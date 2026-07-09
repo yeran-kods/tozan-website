@@ -2,6 +2,13 @@
 <html lang="en">
 
 <head>
+  <script>
+    (function () {
+      if (localStorage.getItem('tozanAccessGranted') !== 'true') {
+        location.replace('/login.html?redirect=' + encodeURIComponent(location.pathname + location.search));
+      }
+    })();
+  </script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Tozan November 2025 Gallery - Sacred Pilgrimage Memories</title>
