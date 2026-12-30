@@ -61,7 +61,6 @@ window.ALBUMS = [
      "images/members-10.jpg",
      "images/members-11.jpg",
      "images/members-12.jpg",
-     "images/members-13.jpg",
      "images/members-14.jpg",
      "images/members-15.jpg",
      "images/members-16.jpg",
