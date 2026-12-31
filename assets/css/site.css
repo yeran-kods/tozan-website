@@ -123,7 +123,12 @@ section[id]{scroll-margin-top:1rem}
 #album .lead{margin:0}
 .thumbs{display:grid;gap:.5rem;grid-template-columns:repeat(auto-fill,minmax(11rem,1fr));margin-top:1.5rem}
 .thumbs button{border:0;padding:0;background:var(--soft);cursor:zoom-in;aspect-ratio:1;border-radius:.5rem;overflow:hidden;color:var(--ink);font:500 .9375rem var(--sans)}
-.thumbs img{width:100%;height:100%;object-fit:cover}
+.thumbs img,.thumbs video{width:100%;height:100%;object-fit:cover;display:block}
+.is-video{position:relative;--play:clamp(2.25rem,5vw,3rem)}
+.thumbs .is-video{cursor:pointer}
+.is-video > *{pointer-events:none}
+.is-video::before{content:"";position:absolute;z-index:1;inset:0;margin:auto;width:var(--play);height:var(--play);border-radius:50%;background:rgb(255 255 255/.92)}
+.is-video::after{content:"";position:absolute;z-index:1;inset:0;margin:auto;width:calc(var(--play)*.3);height:calc(var(--play)*.36);translate:8% 0;background:var(--ink);clip-path:polygon(0 0,100% 50%,0 100%)}
 .more{margin-top:2rem;text-align:center}
 
 /* Photo viewer: photo on white, round arrows at the sides, small thumbnails below. */
@@ -148,7 +153,8 @@ html:has(.viewer[open]){overflow:hidden}
 .viewer .strip button{flex:none;width:4rem;height:4rem;padding:0;border:0;border-radius:.6rem;overflow:hidden;background:var(--soft);color:var(--ink);font-size:.9rem;opacity:.45;cursor:pointer;transition:opacity .15s}
 .viewer .strip button:hover{opacity:.8}
 .viewer .strip button[aria-current]{opacity:1;box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--ink)}
-.viewer .strip img{width:100%;height:100%;object-fit:cover}
+.viewer .strip img,.viewer .strip video{width:100%;height:100%;object-fit:cover;display:block}
+.viewer .strip .is-video{--play:1.5rem}
 
 footer{color:var(--muted);padding:2.5rem 24px;text-align:center;font-size:.875rem;border-top:1px solid var(--line)}
 footer p{margin:0}

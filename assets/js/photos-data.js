@@ -1,6 +1,99 @@
 // Photo list. Add a file name under an album to publish it (files live in the R2 bucket).
 window.ALBUMS = [
  {
+  "id": "2026-09",
+  "title": "September 2026",
+  "bigFiles": true,
+  "note": "Group pilgrimage",
+  "sets": [
+   {
+    "name": "Members & groups",
+    "items": [
+     "images/2026-27.jpg",
+     "images/2026-4.JPG",
+     "images/2026-1.jpg",
+     "images/2026-51.jpg",
+     "images/2026-52.jpg",
+     "images/2026-3.JPG",
+     "images/2026-8.JPG",
+     "images/2026-37.jpg",
+     "images/2026-12.jpg",
+     "images/2026-13.jpg",
+     "images/2026-41.jpg",
+     "images/2026-42.jpg",
+     "images/2026-15.jpg",
+     "images/2026-16.jpg",
+     "images/2026-17.jpg",
+     "images/2026-18.jpg",
+     "images/2026-19.jpg",
+     "images/2026-20.jpg",
+     "images/2026-23.jpg",
+     "images/2026-29.jpg",
+     "images/2026-30.jpg",
+     "images/2026-32.jpg",
+     "images/2026-33.jpg",
+     "images/2026-35.jpg",
+     "images/2026-36.jpg",
+     "images/2026-50.jpg",
+     "images/2026-53.jpg",
+     "images/2026-54.jpg",
+     "images/2026-55.jpg",
+     "images/2026-10.jpg",
+     "images/2026-11.jpg"
+    ]
+   },
+   {
+    "name": "Taisekiji grounds",
+    "items": [
+     "images/2026-21.jpg",
+     "images/2026-25.jpg",
+     "images/2026-26.jpg",
+     "images/2026-22.jpg",
+     "images/2026-24.jpg",
+     "images/2026-40.jpg",
+     "images/2026-43.jpg",
+     "images/2026-14.jpg",
+     "images/2026-44.jpg",
+     "images/2026-45.jpg"
+    ]
+   },
+   {
+    "name": "The journey",
+    "items": [
+     "images/2026-5.jpg",
+     "images/2026-6.jpg",
+     "images/2026-7.jpg",
+     "images/2026-9.jpg",
+     "images/2026-2.JPG",
+     "images/2026-56.jpg",
+     "images/2026-57.jpg"
+    ]
+   },
+   {
+    "name": "Places & food",
+    "items": [
+     "images/2026-58.jpg",
+     "images/2026-46.jpg",
+     "images/2026-47.jpg",
+     "images/2026-38.jpg",
+     "images/2026-59.jpg",
+     "images/2026-60.jpg",
+     "images/2026-34.jpg",
+     "images/2026-48.jpg",
+     "images/2026-49.jpg"
+    ]
+   },
+   {
+    "name": "Videos",
+    "items": [
+     "videos/2026-31.MOV",
+     "videos/2026-28.mov",
+     "videos/2026-39.mov"
+    ]
+   }
+  ]
+ },
+ {
   "id": "2026",
   "title": "March 2026",
   "note": "Mr. Dhammika and group",

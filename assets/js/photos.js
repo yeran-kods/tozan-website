@@ -16,6 +16,18 @@
   let stripItems = null;
   let bigFiles = false;
 
+  // Videos use a saved still, assets/video-stills/<file name>.webp. If there is none, the browser shows a frame of the video itself.
+  function videoTile(button, file) {
+    const name = file.split('/').pop().replace(/\.\w+$/, '').replace(/%20/g, '-');
+    const img = el('img', { alt: '', loading: 'lazy' });
+    img.addEventListener('error', () => img.replaceWith(
+      el('video', { src: full(file) + '#t=1', preload: 'metadata', muted: true, playsInline: true, tabIndex: -1 }),
+    ), { once: true });
+    img.src = 'assets/video-stills/' + name + '.webp';
+    button.classList.add('is-video');
+    button.append(img);
+  }
+
   function showAlbums() {
     $('album').hidden = true;
     $('albums').hidden = false;
@@ -55,7 +67,7 @@
       const index = shown + offset;
       const button = el('button', { type: 'button' });
       button.setAttribute('aria-label', (isVideo(file) ? 'Play video ' : 'Open photo ') + (index + 1));
-      if (isVideo(file)) button.textContent = '▶ Video';
+      if (isVideo(file)) videoTile(button, file);
       else button.append(el('img', { src: thumb(file, 400), alt: '', loading: 'lazy' }));
       button.addEventListener('click', () => open(index));
       $('thumbs').append(button);
@@ -70,7 +82,7 @@
     $('strip').replaceChildren(...items.map((file, i) => {
       const button = el('button', { type: 'button' });
       button.setAttribute('aria-label', (isVideo(file) ? 'Video ' : 'Photo ') + (i + 1));
-      if (isVideo(file)) button.textContent = '▶';
+      if (isVideo(file)) videoTile(button, file);
       else button.append(el('img', { src: thumb(file, 400), alt: '', loading: 'lazy' }));
       button.addEventListener('click', () => open(i));
       return button;
