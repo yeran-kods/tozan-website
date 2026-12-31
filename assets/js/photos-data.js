@@ -2,7 +2,7 @@
 window.ALBUMS = [
  {
   "id": "2026",
-  "title": "Early 2026",
+  "title": "March 2026",
   "note": "Mr. Dhammika and group",
   "sets": [
    {
@@ -48,6 +48,7 @@ window.ALBUMS = [
  {
   "id": "2025",
   "title": "November 2025",
+  "bigFiles": true,
   "note": "Group pilgrimage",
   "sets": [
    {

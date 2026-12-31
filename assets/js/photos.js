@@ -3,6 +3,8 @@
   const PAGE = 48;
   const full = (f) => 'https://' + HOST + f;
   const thumb = (f, w) => 'https://images.weserv.nl/?url=' + HOST + f + '&w=' + w + '&h=' + w + '&fit=cover&output=webp&q=76';
+  // Albums marked "bigFiles" hold 10-20 MB originals, so the viewer shows a screen-sized copy instead.
+  const large = (f) => !bigFiles ? full(f) : 'https://images.weserv.nl/?url=' + HOST + f + '&w=2400&we&output=webp&q=82';
   const isVideo = (f) => /\.(mp4|mov|webm)$/i.test(f);
   const $ = (id) => document.getElementById(id);
   const el = (tag, props) => Object.assign(document.createElement(tag), props);
@@ -11,6 +13,8 @@
   let items = [];
   let shown = 0;
   let current = 0;
+  let stripItems = null;
+  let bigFiles = false;
 
   function showAlbums() {
     $('album').hidden = true;
@@ -21,6 +25,7 @@
   function showAlbum(album) {
     $('albums').hidden = true;
     $('album').hidden = false;
+    bigFiles = Boolean(album.bigFiles);
     $('album-title').textContent = album.title;
     $('album-note').textContent = album.note + ' · ' + count(album) + ' photos and videos';
     document.title = album.title + ' photos | Tozan Guide';
@@ -59,16 +64,48 @@
     $('more').hidden = shown >= items.length;
   }
 
+  function buildStrip() {
+    if (stripItems === items) return;
+    stripItems = items;
+    $('strip').replaceChildren(...items.map((file, i) => {
+      const button = el('button', { type: 'button' });
+      button.setAttribute('aria-label', (isVideo(file) ? 'Video ' : 'Photo ') + (i + 1));
+      if (isVideo(file)) button.textContent = '▶';
+      else button.append(el('img', { src: thumb(file, 400), alt: '', loading: 'lazy' }));
+      button.addEventListener('click', () => open(i));
+      return button;
+    }));
+  }
+
+  function photo(file) {
+    const img = el('img', { alt: 'Photo ' + (items.indexOf(file) + 1) });
+    img.addEventListener('error', () => { img.src = full(file); }, { once: true });
+    img.addEventListener('load', () => { if (img.isConnected) $('stage').classList.remove('loading'); });
+    img.src = large(file);
+    return img;
+  }
+
   function open(index) {
     current = (index + items.length) % items.length;
     const file = items[current];
-    const media = isVideo(file)
+    $('stage').classList.toggle('loading', !isVideo(file));
+    $('stage').replaceChildren(isVideo(file)
       ? el('video', { src: full(file), controls: true, autoplay: true, playsInline: true })
-      : el('img', { src: full(file), alt: 'Photo ' + (current + 1) });
-    $('stage').replaceChildren(media);
+      : photo(file));
     $('position').textContent = current + 1 + ' / ' + items.length;
-    $('original').href = full(file);
-    if (!$('viewer').open) $('viewer').showModal();
+    buildStrip();
+    const wasOpen = $('viewer').open;
+    if (!wasOpen) $('viewer').showModal();
+    const strip = $('strip');
+    strip.querySelector('[aria-current]')?.removeAttribute('aria-current');
+    const active = strip.children[current];
+    active.setAttribute('aria-current', 'true');
+    strip.scrollTo({ left: active.offsetLeft - (strip.clientWidth - active.offsetWidth) / 2, behavior: wasOpen ? 'smooth' : 'auto' });
+    // Load the neighbours early so moving on feels instant.
+    [current + 1, current - 1].forEach((i) => {
+      const near = items[(i + items.length) % items.length];
+      if (!isVideo(near)) new Image().src = large(near);
+    });
   }
 
   function route() {
@@ -98,9 +135,11 @@
     if (e.key === 'ArrowLeft') open(current - 1);
     if (e.key === 'ArrowRight') open(current + 1);
   });
+  $('stage').addEventListener('click', (e) => { if (e.target === $('stage')) $('viewer').close(); });
   let startX = null;
-  $('stage').addEventListener('touchstart', (e) => { startX = e.touches[0].clientX; }, { passive: true });
+  $('stage').addEventListener('touchstart', (e) => { startX = e.touches.length === 1 ? e.touches[0].clientX : null; }, { passive: true });
   $('stage').addEventListener('touchend', (e) => {
+    if (startX === null) return;
     const dx = e.changedTouches[0].clientX - startX;
     if (Math.abs(dx) > 50) open(current + (dx < 0 ? 1 : -1));
   });

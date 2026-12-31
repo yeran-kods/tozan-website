@@ -7,21 +7,21 @@
   <meta name="robots" content="noindex, nofollow">
   <title>Photos | Tozan Guide</title>
   <meta name="description" content="Group photos from Tozan journeys, 2002 to 2026.">
-  <meta name="theme-color" content="#141f38">
+  <meta name="theme-color" content="#ffffff">
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <link rel="manifest" href="/site.webmanifest">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Shippori+Mincho:wght@600;700&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap">
   <link rel="stylesheet" href="/assets/css/site.css">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
   <header class="top"><div class="wrap">
     <a class="brand" href="/">Tozan</a>
-    <nav aria-label="Main"><a href="/">Home</a><a href="/visa.html"><span class="long">Passport &amp; </span>Visa</a><a href="/journey.html">Journey<span class="long"> &amp; Packing</span></a><a href="/photos.html" aria-current="page">Photos</a><a href="/tips.html">Budget<span class="long"> &amp; Tips</span></a></nav>
+    <nav aria-label="Main"><a href="/visa.html">Visa</a><a href="/journey.html">Journey</a><a href="/photos.html" aria-current="page">Photos</a><a href="/tips.html">Budget</a></nav>
   </div></header>
   <main id="main">
-<div class="page-head"><div class="wrap"><span class="eyebrow">Memories</span><h1>Group photos</h1><p>Pick a journey. Tap a photo to see it full size.</p></div></div>
+<div class="page-head"><div class="wrap"><h1>Group photos</h1><p>Pick a journey. Tap a photo to see it full size.</p></div></div>
 <section><div class="wrap">
   <div id="albums"><div class="albums" id="album-grid"></div></div>
   <div id="album" hidden>
@@ -35,9 +35,11 @@
   <noscript><p>Please turn on JavaScript to view the photos.</p></noscript>
 </div></section>
 <dialog class="viewer" id="viewer" aria-label="Photo viewer">
-  <div class="bar"><span id="position"></span><span><a id="original" target="_blank" rel="noopener">Original</a> <button type="button" id="close">Close</button></span></div>
+  <div class="bar"><span id="position" aria-live="polite"></span><button type="button" id="close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
   <div class="stage" id="stage"></div>
-  <div class="bar"><button type="button" id="prev">&larr; Previous</button><button type="button" id="next">Next &rarr;</button></div>
+  <button type="button" class="arrow prev" id="prev" aria-label="Previous"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+  <button type="button" class="arrow next" id="next" aria-label="Next"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+  <div class="strip" id="strip"></div>
 </dialog>
   </main>
   <footer><p>A product of <strong>Yenko Studio</strong><span aria-hidden="true">&middot;</span>&copy; 2026</p><nav aria-label="Legal"><a href="/privacy-policy.html">Privacy</a><a href="/terms-of-service.html">Terms</a></nav></footer>
