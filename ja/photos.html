@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>写真 | 登山ガイド</title>
+  <meta name="description" content="2002年から2026年までの登山の団体写真。">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Noto+Sans+JP:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="/assets/css/site.css">
+</head>
+<body>
+  <a class="skip" href="#main">本文へ移動</a>
+  <header class="top"><div class="wrap">
+    <a class="brand" href="/ja/">Tozan</a>
+    <nav aria-label="メインメニュー"><a href="/ja/visa.html">ビザ</a><a href="/ja/journey.html">旅程</a><a href="/ja/photos.html" aria-current="page">写真</a><a href="/ja/tips.html">費用</a></nav>
+    <div class="lang" role="group" aria-label="Language"><a href="/photos.html" lang="en" hreflang="en">English</a><a href="/si/photos.html" lang="si" hreflang="si">සිංහල</a><a href="/ja/photos.html" lang="ja" hreflang="ja" aria-current="true">日本語</a></div>
+  </div></header>
+  <main id="main">
+<div class="page-head"><div class="wrap"><h1>団体写真</h1><p>旅を選んでください。写真をタップすると大きく表示されます。</p></div></div>
+<section><div class="wrap">
+  <div id="albums"><div class="albums" id="album-grid"></div></div>
+  <div id="album" hidden>
+    <p><a href="#">&larr; アルバム一覧</a></p>
+    <h2 id="album-title"></h2>
+    <p class="lead" id="album-note"></p>
+    <div class="toc" id="filters"></div>
+    <div class="thumbs" id="thumbs"></div>
+    <div class="more"><button type="button" class="btn" id="more">もっと見る</button></div>
+  </div>
+  <noscript><p>写真を見るには、JavaScriptを有効にしてください。</p></noscript>
+</div></section>
+<dialog class="viewer" id="viewer" aria-label="写真ビューアー">
+  <div class="bar"><span id="position" aria-live="polite"></span><button type="button" id="close" aria-label="閉じる"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+  <div class="stage" id="stage"></div>
+  <button type="button" class="arrow prev" id="prev" aria-label="前へ"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+  <button type="button" class="arrow next" id="next" aria-label="次へ"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+  <div class="strip" id="strip"></div>
+</dialog>
+  </main>
+  <footer><p><span class="by">制作：<strong>Yenko Studio</strong></span><span aria-hidden="true">&middot;</span>&copy; 2027</p><nav aria-label="規約と方針"><a href="/ja/privacy-policy.html">プライバシー</a><a href="/ja/terms-of-service.html">利用規約</a></nav></footer>
+  <script src="/assets/js/photos-data.js"></script>
+  <script src="/assets/js/photos.js"></script>
+  <script src="/assets/js/lang.js"></script>
+</body>
+</html>

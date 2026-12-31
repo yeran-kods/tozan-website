@@ -1,0 +1,1514 @@
+{
+ "Tozan Guide | Travel to Taisekiji, Japan": {
+  "si": "Tozan මාර්ගෝපදේශය | ජපානයේ ටයිසෙකිජි වෙත ගමන",
+  "ja": "登山ガイド | 大石寺への旅"
+ },
+ "Skip to content": {
+  "si": "අන්තර්ගතයට යන්න",
+  "ja": "本文へ移動"
+ },
+ "Tozan": {
+  "si": "Tozan",
+  "ja": "Tozan"
+ },
+ "Visa": {
+  "si": "වීසා",
+  "ja": "ビザ"
+ },
+ "Journey": {
+  "si": "ගමන",
+  "ja": "旅程"
+ },
+ "Photos": {
+  "si": "ඡායාරූප",
+  "ja": "写真"
+ },
+ "Budget": {
+  "si": "වියදම",
+  "ja": "費用"
+ },
+ "Passport, visa, journey and packing guide with group photos for Sri Lankan members travelling to Taisekiji.": {
+  "si": "ටයිසෙකිජි වෙත යන ශ්‍රී ලාංකික සාමාජිකයන් සඳහා ගමන් බලපත්‍රය, වීසා, ගමන සහ බඩු ඇසිරීම පිළිබඳ මාර්ගෝපදේශය සහ කණ්ඩායම් ඡායාරූප.",
+  "ja": "大石寺へ登山するスリランカのメンバーのための、パスポート・ビザ・旅程・荷造りの案内と団体写真。"
+ },
+ "Main": {
+  "si": "ප්‍රධාන මෙනුව",
+  "ja": "メインメニュー"
+ },
+ "Your Tozan journey, step by step": {
+  "si": "ඔබේ Tozan ගමන, පියවරෙන් පියවර",
+  "ja": "登山の準備を、一歩ずつ"
+ },
+ "Passport, visa, flights, packing and travel to Taisekiji at the foot of Mt. Fuji, for Sri Lankan members.": {
+  "si": "ශ්‍රී ලාංකික සාමාජිකයන් සඳහා ගමන් බලපත්‍රය, වීසා, ගුවන් ගමන්, බඩු ඇසිරීම සහ ෆුජි කඳු පාමුල ටයිසෙකිජි වෙත යන ගමන ගැන තොරතුරු.",
+  "ja": "スリランカのメンバーのために、富士山のふもとにある大石寺への登山に必要なパスポート、ビザ、航空券、荷造り、移動をご案内します。"
+ },
+ "Start with your visa": {
+  "si": "වීසා වලින් පටන් ගන්න",
+  "ja": "まずはビザから"
+ },
+ "See group photos": {
+  "si": "කණ්ඩායම් ඡායාරූප බලන්න",
+  "ja": "団体写真を見る"
+ },
+ "What do you need?": {
+  "si": "ඔබට අවශ්‍ය කුමක්ද?",
+  "ja": "何をお探しですか？"
+ },
+ "Passport &amp; Visa": {
+  "si": "ගමන් බලපත්‍රය සහ වීසා",
+  "ja": "パスポートとビザ"
+ },
+ "Documents, money proof, the application and embassy questions.": {
+  "si": "ලේඛන, මුදල් සාක්ෂි, අයදුම්පත සහ තානාපති කාර්යාලයේ ප්‍රශ්න.",
+  "ja": "必要書類、資金の証明、申請書、大使館からの質問。"
+ },
+ "Packing": {
+  "si": "බඩු ඇසිරීම",
+  "ja": "荷造り"
+ },
+ "Clothes, personal items and what not to carry.": {
+  "si": "ඇඳුම්, පෞද්ගලික දේවල් සහ රැගෙන නොයා යුතු දේවල්.",
+  "ja": "衣類、身の回り品、持ち込めない物。"
+ },
+ "The journey": {
+  "si": "ගමන",
+  "ja": "旅の流れ"
+ },
+ "Airport, flight, Narita, bus and taxi, hotel and return.": {
+  "si": "ගුවන් තොටුපළ, ගුවන් ගමන, නරිටා, බස් සහ ටැක්සි, හෝටලය සහ ආපසු පැමිණීම.",
+  "ja": "空港、機内、成田、バスとタクシー、ホテル、帰国。"
+ },
+ "Budget &amp; Tips": {
+  "si": "වියදම සහ උපදෙස්",
+  "ja": "費用とヒント"
+ },
+ "Sample costs, money, trains and emergency numbers.": {
+  "si": "ආදර්ශ වියදම්, මුදල්, දුම්‍රිය සහ හදිසි අංක.",
+  "ja": "費用の目安、お金、電車、緊急連絡先。"
+ },
+ "Group photos": {
+  "si": "කණ්ඩායම් ඡායාරූප",
+  "ja": "団体写真"
+ },
+ "Albums from 2002 to 2026.": {
+  "si": "2002 සිට 2026 දක්වා ඇල්බම.",
+  "ja": "2002年から2026年までのアルバム。"
+ },
+ "Key deadlines": {
+  "si": "වැදගත් කාල සීමා",
+  "ja": "大切な期限"
+ },
+ "At least 2 months before": {
+  "si": "අවම වශයෙන් මාස 2කට පෙර",
+  "ja": "2か月前まで"
+ },
+ "Your group leader sends member names to the Tozan committee for Head Temple approval.": {
+  "si": "ප්‍රධාන විහාරයේ අනුමැතිය සඳහා ඔබේ කණ්ඩායම් නායකයා සාමාජිකයන්ගේ නම් Tozan කමිටුවට යවයි.",
+  "ja": "総本山の許可を受けるため、グループリーダーがメンバーの名前を登山委員会に送ります。"
+ },
+ "At least 45 days before": {
+  "si": "අවම වශයෙන් දින 45කට පෙර",
+  "ja": "45日前まで"
+ },
+ "Hand over your documents and tentative flight and hotel bookings for checking.": {
+  "si": "පරීක්ෂා කිරීම සඳහා ඔබේ ලේඛන සහ තාවකාලික ගුවන් හා හෝටල් වෙන්කිරීම් භාර දෙන්න.",
+  "ja": "確認のため、書類と、航空券・ホテルの仮予約を提出します。"
+ },
+ "When the invitation letter arrives": {
+  "si": "ආරාධනා ලිපිය ලැබුණු විට",
+  "ja": "招待状が届いたら"
+ },
+ "Confirm flights and hotel, then book your visa appointment.": {
+  "si": "ගුවන් ගමන් සහ හෝටලය තහවුරු කර, ඉන්පසු වීසා හමුව වෙන් කරගන්න.",
+  "ja": "航空券とホテルを確定し、ビザ申請の予約を取ります。"
+ },
+ "Up to 3 months before, and no later than 4 weeks": {
+  "si": "මාස 3ක් දක්වා කලින්, සති 4කට වඩා ප්‍රමාද නොවී",
+  "ja": "3か月前から、遅くとも4週間前まで"
+ },
+ "Submit the visa application. Earlier is safer.": {
+  "si": "වීසා අයදුම්පත ඉදිරිපත් කරන්න. කලින් කිරීම වඩා ආරක්ෂිතයි.",
+  "ja": "ビザを申請します。早めの申請が安心です。"
+ },
+ "24 to 72 hours before flying": {
+  "si": "ගුවන් ගමනට පැය 24 ත් 72 ත් අතර කාලයකට පෙර",
+  "ja": "出発の24〜72時間前"
+ },
+ "Complete <a>Visit Japan Web</a> and save your QR codes.": {
+  "si": "<a>Visit Japan Web</a> සම්පූර්ණ කර ඔබේ QR කේත සුරකින්න.",
+  "ja": "<a>Visit Japan Web</a>の登録を済ませ、QRコードを保存します。"
+ },
+ "Meet us in Colombo": {
+  "si": "කොළඹදී අපව හමුවන්න",
+  "ja": "コロンボでのご相談"
+ },
+ "Ask for help with your preparation at the Propagation Center in Kollupitiya. Please contact the center before visiting.": {
+  "si": "ගමනට සූදානම් වීමට කොල්ලුපිටියේ ප්‍රචාරක මධ්‍යස්ථානයෙන් උදව් ඉල්ලන්න. පැමිණීමට පෙර මධ්‍යස්ථානය අමතන්න.",
+  "ja": "準備についてのご相談は、コッルピティヤの布教所へどうぞ。お越しの前にご連絡ください。"
+ },
+ "A product of <strong>Yenko Studio</strong>": {
+  "si": "<strong>Yenko Studio</strong> නිෂ්පාදනයක්",
+  "ja": "制作：<strong>Yenko Studio</strong>"
+ },
+ "Privacy": {
+  "si": "පෞද්ගලිකත්වය",
+  "ja": "プライバシー"
+ },
+ "Terms": {
+  "si": "නියමයන්",
+  "ja": "利用規約"
+ },
+ "Taisekiji temple hall with Mt. Fuji behind it": {
+  "si": "පසුබිමේ ෆුජි කන්ද සහිත ටයිසෙකිජි විහාර ශාලාව",
+  "ja": "富士山を背にした大石寺の堂宇"
+ },
+ "Propagation Center, Kollupitiya": {
+  "si": "ප්‍රචාරක මධ්‍යස්ථානය, කොල්ලුපිටිය",
+  "ja": "布教所（コッルピティヤ）"
+ },
+ "Legal": {
+  "si": "නීතිමය තොරතුරු",
+  "ja": "規約と方針"
+ },
+ "Passport & Visa | Tozan Guide": {
+  "si": "ගමන් බලපත්‍රය සහ වීසා | Tozan මාර්ගෝපදේශය",
+  "ja": "パスポートとビザ | 登山ガイド"
+ },
+ "Passport, documents, money proof and the Japan visa steps for Tozan.": {
+  "si": "Tozan සඳහා ගමන් බලපත්‍රය, ලේඛන, මුදල් සාක්ෂි සහ ජපන් වීසා පියවර.",
+  "ja": "登山のためのパスポート、書類、資金の証明、日本のビザ申請の手順。"
+ },
+ "Applying for and receiving the visa is each member’s own responsibility. The committee and communicator can help, but only the embassy decides.": {
+  "si": "වීසා සඳහා අයදුම් කිරීම සහ ලබා ගැනීම එක් එක් සාමාජිකයාගේ වගකීමකි. කමිටුවට සහ සම්බන්ධීකාරකට උදව් කළ හැකි නමුත් තීරණය ගන්නේ තානාපති කාර්යාලය පමණි.",
+  "ja": "ビザの申請と取得は、メンバー各自の責任です。委員会と連絡担当者はお手伝いできますが、決定するのは大使館だけです。"
+ },
+ "Before you start": {
+  "si": "පටන් ගැනීමට පෙර",
+  "ja": "はじめに"
+ },
+ "Checklist": {
+  "si": "ලැයිස්තුව",
+  "ja": "チェックリスト"
+ },
+ "Steps": {
+  "si": "පියවර",
+  "ja": "手順"
+ },
+ "Money": {
+  "si": "මුදල්",
+  "ja": "お金"
+ },
+ "Embassy questions": {
+  "si": "තානාපති කාර්යාලයේ ප්‍රශ්න",
+  "ja": "大使館からの質問"
+ },
+ "Group travel": {
+  "si": "කණ්ඩායම් ගමන",
+  "ja": "団体での旅行"
+ },
+ "Applications go through the <strong>Japan Visa Application Centre in Colombo</strong> (run by VFS Global). This guide follows the category <strong>Short Term Stay, Non-Profit Business Affairs</strong>, using the centre’s checklist dated July 2025 and an application prepared in mid 2026.": {
+  "si": "අයදුම්පත් භාර ගන්නේ <strong>කොළඹ ජපන් වීසා අයදුම් මධ්‍යස්ථානය</strong> (VFS Global විසින් පවත්වාගෙන යයි) හරහාය. මෙම මාර්ගෝපදේශය <strong>Short Term Stay, Non-Profit Business Affairs</strong> (කෙටි කාලීන නැවතීම, ලාභ නොලබන කටයුතු) කාණ්ඩය අනුව සකසා ඇත. මේ සඳහා මධ්‍යස්ථානයේ 2025 ජූලි දිනැති ලැයිස්තුව සහ 2026 මැද භාගයේ සකස් කළ අයදුම්පතක් යොදාගෙන ඇත.",
+  "ja": "申請は、<strong>コロンボの日本ビザ申請センター</strong>（VFS Globalが運営）で受け付けています。この案内は<strong>Short Term Stay, Non-Profit Business Affairs</strong>（短期滞在・非営利の用務）の区分に沿い、同センターの2025年7月付チェックリストと、2026年半ばに準備した申請をもとにしています。"
+ },
+ "Timing": {
+  "si": "කාලය",
+  "ja": "時期"
+ },
+ "The centre advises applying up to three months ahead of travel.": {
+  "si": "ගමනට මාස තුනක් දක්වා කලින් අයදුම් කරන ලෙස මධ්‍යස්ථානය උපදෙස් දෙයි.",
+  "ja": "センターは、旅行の3か月前から申請するよう案内しています。"
+ },
+ "Processing is about 5 working days, longer if more checks are needed.": {
+  "si": "සැකසීමට වැඩ කරන දින 5ක් පමණ ගත වේ. වැඩිදුර පරීක්ෂා අවශ්‍ය නම් තවත් කල් ගත වේ.",
+  "ja": "審査は約5業務日です。追加の確認が必要な場合は、さらに日数がかかります。"
+ },
+ "Book your appointment online and arrive 15 minutes early.": {
+  "si": "හමුව අන්තර්ජාලයෙන් වෙන් කර විනාඩි 15ක් කලින් පැමිණෙන්න.",
+  "ja": "オンラインで予約し、15分前に到着してください。"
+ },
+ "Fees": {
+  "si": "ගාස්තු",
+  "ja": "料金"
+ },
+ "The centre’s service charge was LKR 5,500 per person in June 2026.": {
+  "si": "2026 ජූනි මාසයේ මධ්‍යස්ථානයේ සේවා ගාස්තුව එක් අයෙකුට රු. 5,500 කි.",
+  "ja": "センターの手数料は、2026年6月時点で1人5,500スリランカ・ルピーでした。"
+ },
+ "Pay online when booking or as the centre instructs. Check current charges and any visa fee.": {
+  "si": "වෙන් කරන විට අන්තර්ජාලයෙන් හෝ මධ්‍යස්ථානයේ උපදෙස් අනුව ගෙවන්න. වත්මන් ගාස්තු සහ වීසා ගාස්තුව පරීක්ෂා කරන්න.",
+  "ja": "予約時にオンラインで、またはセンターの案内に従って支払います。最新の手数料とビザ料金を確認してください。"
+ },
+ "Group members can share one appointment booking.": {
+  "si": "කණ්ඩායමේ සාමාජිකයන්ට එකම හමු වෙන්කිරීමක් භාවිත කළ හැකිය.",
+  "ja": "グループのメンバーは、1つの予約にまとめることができます。"
+ },
+ "Paperwork rules": {
+  "si": "ලේඛන නීති",
+  "ja": "書類の決まり"
+ },
+ "Bring all originals, plus a separate full set of A4 photocopies.": {
+  "si": "සියලු මුල් පිටපත් සහ වෙනම A4 ඡායා පිටපත් සම්පූර්ණ කට්ටලයක් ගෙන එන්න.",
+  "ja": "原本すべてと、A4サイズのコピー一式を別に用意してください。"
+ },
+ "Sort both sets in the checklist order.": {
+  "si": "කට්ටල දෙකම ලැයිස්තුවේ පිළිවෙළට සකසන්න.",
+  "ja": "原本とコピーは、どちらもチェックリストの順に並べます。"
+ },
+ "No pins, staples, clips, tape or glue.": {
+  "si": "අල්පෙනෙති, ස්ටේපල්, ක්ලිප්, ටේප් හෝ ගම් යොදන්න එපා.",
+  "ja": "ピン、ホチキス、クリップ、テープ、のりは使わないでください。"
+ },
+ "Sinhala or Tamil documents need an official English translation.": {
+  "si": "සිංහල හෝ දෙමළ ලේඛන සඳහා නිල ඉංග්‍රීසි පරිවර්තනයක් අවශ්‍යයි.",
+  "ja": "シンハラ語・タミル語の書類には、公式の英訳が必要です。"
+ },
+ "Your name must match on passport, NIC and birth certificate.": {
+  "si": "ගමන් බලපත්‍රයේ, ජාතික හැඳුනුම්පතේ සහ උප්පැන්න සහතිකයේ ඔබේ නම එක සමාන විය යුතුය.",
+  "ja": "パスポート、国民身分証（NIC）、出生証明書の氏名は一致していなければなりません。"
+ },
+ "Document checklist": {
+  "si": "ලේඛන ලැයිස්තුව",
+  "ja": "必要書類チェックリスト"
+ },
+ "Your ticks are saved on this phone or computer only.": {
+  "si": "ඔබ ලකුණු කළ දේවල් සුරැකෙන්නේ මෙම දුරකථනයේ හෝ පරිගණකයේ පමණි.",
+  "ja": "チェックの内容は、お使いのスマートフォンまたはパソコンにだけ保存されます。"
+ },
+ "Forms and passport": {
+  "si": "පෝරම සහ ගමන් බලපත්‍රය",
+  "ja": "申請書類とパスポート"
+ },
+ "Centre’s requisition form and checklist, filled in": {
+  "si": "මධ්‍යස්ථානයේ ඉල්ලුම් පෝරමය සහ ලැයිස්තුව, සම්පූර්ණ කර",
+  "ja": "センターの申込用紙とチェックリスト（記入済み）"
+ },
+ "Appointment confirmation, printed": {
+  "si": "හමුව තහවුරු කිරීමේ ලේඛනය, මුද්‍රණය කර",
+  "ja": "予約確認書（印刷したもの）"
+ },
+ "Visa application form, one per person": {
+  "si": "වීසා අයදුම්පත, එක් අයෙකුට එක බැගින්",
+  "ja": "ビザ申請書（1人1部）"
+ },
+ "Photo 45 mm × 35 mm, white background, full face, 7 mm above the head, taken within 6 months": {
+  "si": "ඡායාරූපය: මි.මී. 45 × 35, සුදු පසුබිම, සම්පූර්ණ මුහුණ, හිසට ඉහළින් මි.මී. 7 ක ඉඩ, මාස 6ක් ඇතුළත ගත් එකක්",
+  "ja": "写真：縦45 mm × 横35 mm、白い背景、正面、頭上に7 mmの余白、6か月以内に撮影したもの"
+ },
+ "Passport with at least two blank pages (keep 6 months validity)": {
+  "si": "අවම වශයෙන් හිස් පිටු දෙකක් ඇති ගමන් බලපත්‍රය (මාස 6ක වලංගු කාලයක් තබා ගන්න)",
+  "ja": "空白ページが2ページ以上あるパスポート（残存有効期間は6か月以上を目安に）"
+ },
+ "2 copies of the passport bio page (pages 2 and 3)": {
+  "si": "ගමන් බලපත්‍රයේ පෞද්ගලික තොරතුරු පිටුවේ (පිටු 2 සහ 3) පිටපත් 2ක්",
+  "ja": "パスポートの身分事項ページ（2〜3ページ）のコピー2部"
+ },
+ "1 copy of the alteration page (pages 4 and 5), if it applies": {
+  "si": "සංශෝධන පිටුවේ (පිටු 4 සහ 5) පිටපත් 1ක්, අදාළ නම්",
+  "ja": "訂正事項ページ（4〜5ページ）のコピー1部（該当する場合）"
+ },
+ "From Japan": {
+  "si": "ජපානයෙන්",
+  "ja": "日本から届く書類"
+ },
+ "Letter of reason for invitation": {
+  "si": "ආරාධනයට හේතුව දක්වන ලිපිය (Letter of reason for invitation)",
+  "ja": "招へい理由書"
+ },
+ "Letter of guarantee": {
+  "si": "ඇපකර ලිපිය (Letter of guarantee)",
+  "ja": "身元保証書"
+ },
+ "List of visa applicants (Japanese and English)": {
+  "si": "වීසා අයදුම්කරුවන්ගේ ලැයිස්තුව (ජපන් සහ ඉංග්‍රීසි)",
+  "ja": "査証申請人名簿（日本語と英語）"
+ },
+ "Schedule of stay, day by day": {
+  "si": "නැවතී සිටින කාලයේ දිනපතා වැඩසටහන (Schedule of stay)",
+  "ja": "滞在予定表（日ごと）"
+ },
+ "Overview of the inviting organisation": {
+  "si": "ආරාධනා කරන සංවිධානය පිළිබඳ හැඳින්වීම",
+  "ja": "招へい団体の概要説明書"
+ },
+ "Letter from the communicator and the invitation envelope": {
+  "si": "සම්බන්ධීකාරකගේ ලිපිය සහ ආරාධනා ලියුම් කවරය",
+  "ja": "連絡担当者からの手紙と、招待状の封筒"
+ },
+ "Travel": {
+  "si": "ගමන් ලේඛන",
+  "ja": "旅行関係"
+ },
+ "Round trip flight reservation or agent’s itinerary": {
+  "si": "යාමේ සහ ඒමේ ගුවන් වෙන්කිරීම හෝ නියෝජිතයාගේ ගමන් සැලැස්ම",
+  "ja": "往復航空券の予約確認書、または旅行会社の旅程表"
+ },
+ "Reservation for every hotel or lodge, listing the guests": {
+  "si": "සෑම හෝටලයකම හෝ ලැගුම්හලකම වෙන්කිරීම, නවතින අයගේ නම් සමඟ",
+  "ja": "すべてのホテル・宿の予約確認書（宿泊者名入り）"
+ },
+ "Your own day by day itinerary with contacts": {
+  "si": "සම්බන්ධතා තොරතුරු සහිත ඔබේම දිනපතා ගමන් සැලැස්ම",
+  "ja": "連絡先を入れた、ご自身の日ごとの旅程表"
+ },
+ "Travel insurance covering every travel date": {
+  "si": "ගමනේ සෑම දිනයක්ම ආවරණය වන සංචාරක රක්ෂණය",
+  "ja": "旅行の全日程を補償する旅行保険"
+ },
+ "Personal documents": {
+  "si": "පෞද්ගලික ලේඛන",
+  "ja": "個人の書類"
+ },
+ "National Identity Card copy, with English translation": {
+  "si": "ජාතික හැඳුනුම්පතේ පිටපත, ඉංග්‍රීසි පරිවර්තනය සමඟ",
+  "ja": "国民身分証（NIC）のコピーと英訳"
+ },
+ "Birth certificate, with certified English translation": {
+  "si": "උප්පැන්න සහතිකය, සහතික කළ ඉංග්‍රීසි පරිවර්තනය සමඟ",
+  "ja": "出生証明書と、認証された英訳"
+ },
+ "Marriage certificate and translation, if married": {
+  "si": "විවාහක නම් විවාහ සහතිකය සහ පරිවර්තනය",
+  "ja": "結婚証明書と英訳（既婚の方）"
+ },
+ "Affidavit or passport endorsement, if your name is spelled differently anywhere": {
+  "si": "කොතැනක හෝ ඔබේ නම වෙනස් ලෙස ලියා ඇත්නම් දිවුරුම් ප්‍රකාශයක් හෝ ගමන් බලපත්‍රයේ සටහනක්",
+  "ja": "宣誓供述書またはパスポートの追記（氏名のつづりが異なる書類がある場合）"
+ },
+ "Work": {
+  "si": "රැකියාව",
+  "ja": "仕事"
+ },
+ "Employed: letter with your joining date, position and approved leave dates": {
+  "si": "රැකියාවක් කරන අය: සේවයට බැඳුණු දිනය, තනතුර සහ අනුමත නිවාඩු දින සඳහන් ලිපියක්",
+  "ja": "会社員の方：入社日、役職、承認された休暇の日付が入った証明書"
+ },
+ "Self-employed: your own covering letter": {
+  "si": "ස්වයං රැකියාවක් කරන අය: ඔබ විසින්ම ලියූ ආවරණ ලිපියක්",
+  "ja": "自営業の方：ご自身で書いた説明書"
+ },
+ "Salary slips (at least the last 3 months), signed, or a declaration on company letterhead": {
+  "si": "අත්සන් කළ වැටුප් පත්‍රිකා (අවම වශයෙන් අවසන් මාස 3), නැතහොත් සමාගමේ ලිපි ශීර්ෂය සහිත ප්‍රකාශයක්",
+  "ja": "給与明細（直近3か月分以上、署名入り）、または会社のレターヘッドを使った証明書"
+ },
+ "Bank statements for the last 3 months (savings: copies of all used passbook pages)": {
+  "si": "අවසන් මාස 3 සඳහා බැංකු ප්‍රකාශන (ඉතිරිකිරීමේ ගිණුම්: පාස් පොතේ භාවිත කළ සියලු පිටුවල පිටපත්)",
+  "ja": "直近3か月の銀行取引明細（普通預金は、通帳の使用済みページすべてのコピー）"
+ },
+ "Bank balance confirmation letter for each account or fixed deposit": {
+  "si": "එක් එක් ගිණුම හෝ ස්ථාවර තැන්පතුව සඳහා බැංකු ශේෂය තහවුරු කරන ලිපිය",
+  "ja": "口座または定期預金ごとの残高証明書"
+ },
+ "NIC, birth and marriage certificates are needed for <strong>every</strong> trip, even if you have been to Japan before. If your company pays for the visit, or you run a business, the centre’s checklist asks for company documents instead or as well. Ask the centre what applies to you.": {
+  "si": "ඔබ මීට පෙර ජපානයට ගොස් තිබුණත්, <strong>සෑම</strong> ගමනකටම ජාතික හැඳුනුම්පත, උප්පැන්න සහතිකය සහ විවාහ සහතිකය අවශ්‍යයි. ඔබේ සමාගම ගමනට මුදල් ගෙවන්නේ නම් හෝ ඔබ ව්‍යාපාරයක් කරන්නේ නම්, මධ්‍යස්ථානයේ ලැයිස්තුව අනුව ඒ වෙනුවට හෝ ඊට අමතරව සමාගම් ලේඛන අවශ්‍ය වේ. ඔබට අදාළ දේ මධ්‍යස්ථානයෙන් අසන්න.",
+  "ja": "国民身分証、出生証明書、結婚証明書は、以前に日本へ行ったことがある方も、<strong>毎回</strong>必要です。会社が費用を負担する場合や、事業を営んでいる場合は、センターのチェックリストにより、代わりに、または追加で会社の書類が必要です。ご自身に必要なものはセンターにお尋ねください。"
+ },
+ "Insurance: read the exclusions. Some policies do not cover existing medical conditions. If you have one, buy cover that includes it.": {
+  "si": "රක්ෂණය: ආවරණය නොවන දේවල් කියවන්න. සමහර රක්ෂණ දැනට ඇති රෝගී තත්ත්ව ආවරණය නොකරයි. ඔබට එවැනි තත්ත්වයක් ඇත්නම් එය ඇතුළත් රක්ෂණයක් ගන්න.",
+  "ja": "保険：補償されない項目を必ず読んでください。持病が対象外の保険もあります。持病のある方は、それを補償する保険に加入してください。"
+ },
+ "Order of the file": {
+  "si": "ගොනුවේ පිළිවෙළ",
+  "ja": "書類を並べる順番"
+ },
+ "Arrange originals and copies like this:": {
+  "si": "මුල් පිටපත් සහ ඡායා පිටපත් මෙසේ සකසන්න:",
+  "ja": "原本とコピーを、次の順に並べます。"
+ },
+ "Requisition form and checklist, then the appointment confirmation": {
+  "si": "ඉල්ලුම් පෝරමය සහ ලැයිස්තුව, ඉන්පසු හමුව තහවුරු කිරීම",
+  "ja": "申込用紙とチェックリスト、続いて予約確認書"
+ },
+ "Application form with photo": {
+  "si": "ඡායාරූපය සහිත අයදුම්පත",
+  "ja": "写真を貼った申請書"
+ },
+ "Passport bio page copies": {
+  "si": "ගමන් බලපත්‍රයේ පෞද්ගලික තොරතුරු පිටුවේ පිටපත්",
+  "ja": "パスポートの身分事項ページのコピー"
+ },
+ "Documents from Japan": {
+  "si": "ජපානයෙන් ලැබුණු ලේඛන",
+  "ja": "日本から届いた書類"
+ },
+ "Itinerary, flights, hotel reservations": {
+  "si": "ගමන් සැලැස්ම, ගුවන් ගමන්, හෝටල් වෙන්කිරීම්",
+  "ja": "旅程表、航空券、ホテルの予約確認書"
+ },
+ "Travel insurance": {
+  "si": "සංචාරක රක්ෂණය",
+  "ja": "旅行保険"
+ },
+ "Employment letter": {
+  "si": "රැකියා ලිපිය",
+  "ja": "在職証明書"
+ },
+ "Birth certificate and translation, affidavit, NIC and translation": {
+  "si": "උප්පැන්න සහතිකය සහ පරිවර්තනය, දිවුරුම් ප්‍රකාශය, ජාතික හැඳුනුම්පත සහ පරිවර්තනය",
+  "ja": "出生証明書と英訳、宣誓供述書、国民身分証と英訳"
+ },
+ "Bank statements, balance letters, salary slips": {
+  "si": "බැංකු ප්‍රකාශන, ශේෂ ලිපි, වැටුප් පත්‍රිකා",
+  "ja": "銀行取引明細、残高証明書、給与明細"
+ },
+ "Put a name label on the originals folder and another on the copies folder.": {
+  "si": "මුල් පිටපත් ගොනුවේ සහ ඡායා පිටපත් ගොනුවේ වෙන වෙනම නම් ලේබලයක් අලවන්න.",
+  "ja": "原本のファイルとコピーのファイルに、それぞれ名前のラベルを貼ってください。"
+ },
+ "Filling in the application form": {
+  "si": "අයදුම්පත පිරවීම",
+  "ja": "申請書の書き方"
+ },
+ "Use CAPITAL letters, clear handwriting or typing, and your name exactly as in the passport. Have these ready:": {
+  "si": "ඉංග්‍රීසි ලොකු අකුරු (CAPITAL) භාවිත කර, පැහැදිලි අත් අකුරින් හෝ ටයිප් කර, නම හරියටම ගමන් බලපත්‍රයේ ඇති පරිදි ලියන්න. මේවා සූදානම් කරගන්න:",
+  "ja": "英語の大文字で、読みやすく手書きするか入力し、氏名はパスポートのとおりに書きます。次の情報を用意してください。"
+ },
+ "Passport number, issue and expiry dates, NIC number": {
+  "si": "ගමන් බලපත්‍ර අංකය, නිකුත් කළ සහ කල් ඉකුත්වන දින, ජාතික හැඳුනුම්පත් අංකය",
+  "ja": "パスポートの番号・発行日・有効期限、国民身分証の番号"
+ },
+ "Purpose of visit, length of stay, arrival date, port of entry and flight number": {
+  "si": "ගමනේ අරමුණ, නැවතී සිටින කාලය, පැමිණෙන දිනය, ඇතුළු වන ගුවන් තොටුපළ සහ ගුවන් ගමන් අංකය",
+  "ja": "渡航の目的、滞在日数、到着日、到着空港、便名"
+ },
+ "Name, address and phone of every place you will stay": {
+  "si": "ඔබ නවතින සෑම ස්ථානයකම නම, ලිපිනය සහ දුරකථන අංකය",
+  "ja": "宿泊先すべての名称、住所、電話番号"
+ },
+ "Dates of earlier stays in Japan": {
+  "si": "මීට පෙර ජපානයේ නැවතී සිටි දින",
+  "ja": "これまでに日本に滞在した日付"
+ },
+ "Your home address, phone, email, job and employer": {
+  "si": "ඔබේ නිවසේ ලිපිනය, දුරකථන අංකය, ඊමේල්, රැකියාව සහ සේවා ස්ථානය",
+  "ja": "自宅の住所、電話番号、メールアドレス、職業、勤務先"
+ },
+ "Guarantor and inviter details, copied from the documents sent from Japan": {
+  "si": "ඇපකරු සහ ආරාධනා කරන්නාගේ විස්තර, ජපානයෙන් එවූ ලේඛන වලින් පිටපත් කර",
+  "ja": "身元保証人と招へい人の情報（日本から届いた書類のとおりに）"
+ },
+ "Honest yes or no answers to the declaration questions": {
+  "si": "ප්‍රකාශන කොටසේ ප්‍රශ්න වලට අවංක \"ඔව්\" හෝ \"නැත\" පිළිතුරු",
+  "ja": "申告の質問への、正直な「はい」「いいえ」の回答"
+ },
+ "Sign and date it. The checklist also asks for trips to Japan within the last year.": {
+  "si": "අත්සන් කර දිනය යොදන්න. පසුගිය වසර තුළ ජපානයට ගිය ගමන් ගැනද ලැයිස්තුවේ අසයි.",
+  "ja": "署名と日付を入れます。チェックリストでは、過去1年以内の日本への渡航についても尋ねられます。"
+ },
+ "Letters from your employer and bank": {
+  "si": "සේවා ස්ථානයෙන් සහ බැංකුවෙන් ලිපි",
+  "ja": "勤務先と銀行の証明書"
+ },
+ "Address them to: The Visa Officer, Embassy of Japan, Colombo 7. Ask early, as banks and employers take a few days.": {
+  "si": "මෙසේ යොමු කරන්න: The Visa Officer, Embassy of Japan, Colombo 7. බැංකු සහ සේවා ස්ථාන වලට දින කිහිපයක් ගත වන නිසා කලින් ඉල්ලන්න.",
+  "ja": "宛先：The Visa Officer, Embassy of Japan, Colombo 7。銀行や勤務先での発行には数日かかるため、早めに依頼してください。"
+ },
+ "Employer: your name, passport number, joining date, job title and the approved leave dates.": {
+  "si": "සේවා ස්ථානය: ඔබේ නම, ගමන් බලපත්‍ර අංකය, සේවයට බැඳුණු දිනය, තනතුර සහ අනුමත නිවාඩු දින.",
+  "ja": "勤務先：氏名、パスポート番号、入社日、役職、承認された休暇の日付。"
+ },
+ "Bank: account type, account number, opening date and balance on a stated date.": {
+  "si": "බැංකුව: ගිණුම් වර්ගය, ගිණුම් අංකය, ආරම්භ කළ දිනය සහ සඳහන් කළ දිනයක ශේෂය.",
+  "ja": "銀行：口座の種類、口座番号、開設日、指定日の残高。"
+ },
+ "Step by step": {
+  "si": "පියවරෙන් පියවර",
+  "ja": "申請の手順"
+ },
+ "Get approval to go": {
+  "si": "යාමට අනුමැතිය ලබා ගන්න",
+  "ja": "登山の許可を受ける"
+ },
+ "At least 2 months ahead, give the Tozan committee:": {
+  "si": "අවම වශයෙන් මාස 2කට පෙර Tozan කමිටුවට මේවා දෙන්න:",
+  "ja": "2か月前までに、次の情報を登山委員会に提出します。"
+ },
+ "Full name, surname and other names exactly as in your passport": {
+  "si": "හරියටම ගමන් බලපත්‍රයේ ඇති පරිදි සම්පූර්ණ නම, වාසගම සහ අනෙක් නම්",
+  "ja": "氏名（パスポートの表記どおりの姓と名）"
+ },
+ "Address, phone numbers, date of birth, age, gender, occupation": {
+  "si": "ලිපිනය, දුරකථන අංක, උපන් දිනය, වයස, ස්ත්‍රී/පුරුෂ භාවය, රැකියාව",
+  "ja": "住所、電話番号、生年月日、年齢、性別、職業"
+ },
+ "Passport number and expiry date": {
+  "si": "ගමන් බලපත්‍ර අංකය සහ කල් ඉකුත්වන දිනය",
+  "ja": "パスポートの番号と有効期限"
+ },
+ "First visit or years of earlier visits, and travel dates": {
+  "si": "පළමු ගමනද නැතහොත් මීට පෙර ගිය වසර, සහ ගමන් දින",
+  "ja": "初めての登山か、これまでに登山した年、および旅行の日程"
+ },
+ "Wheelchair or other special needs": {
+  "si": "රෝද පුටුවක් හෝ වෙනත් විශේෂ අවශ්‍යතා",
+  "ja": "車いすなど、特別な配慮の必要"
+ },
+ "Hand these to the committee in person. This website does not collect them.": {
+  "si": "මේවා කමිටුවට අතින්ම භාර දෙන්න. මෙම වෙබ් අඩවිය එම තොරතුරු එකතු නොකරයි.",
+  "ja": "これらは委員会に直接手渡してください。このサイトでは収集しません。"
+ },
+ "Submit documents for checking": {
+  "si": "පරීක්ෂාව සඳහා ලේඛන ඉදිරිපත් කරන්න",
+  "ja": "確認のため書類を提出する"
+ },
+ "At least 45 days before departure. Tentative bookings are enough at this stage. Ask an experienced member to check your papers.": {
+  "si": "පිටත් වීමට අවම වශයෙන් දින 45කට පෙර. මේ අවස්ථාවේ තාවකාලික වෙන්කිරීම් ප්‍රමාණවත්‍ය. ඔබේ ලේඛන පරීක්ෂා කරන ලෙස පළපුරුදු සාමාජිකයෙකුගෙන් ඉල්ලන්න.",
+  "ja": "出発の45日前までに提出します。この段階では仮予約で構いません。経験のあるメンバーに書類を見てもらいましょう。"
+ },
+ "Receive the invitation letter": {
+  "si": "ආරාධනා ලිපිය ලබා ගන්න",
+  "ja": "招待状を受け取る"
+ },
+ "It is issued from the details you sent, so avoid changes after submitting. Now confirm your flights and hotel.": {
+  "si": "එය නිකුත් කරන්නේ ඔබ එවූ විස්තර අනුවයි, එබැවින් ඉදිරිපත් කළ පසු වෙනස්කම් නොකරන්න. දැන් ගුවන් ගමන් සහ හෝටලය තහවුරු කරන්න.",
+  "ja": "招待状は、提出した情報をもとに発行されます。提出後の変更は避けてください。届いたら、航空券とホテルを確定します。"
+ },
+ "Fill in the application": {
+  "si": "අයදුම්පත පුරවන්න",
+  "ja": "申請書に記入する"
+ },
+ "Write neatly in English and answer every field (write “N/A” if it does not apply). No eraser or correction fluid. Sign the same way as in your passport. Take the latest form from the embassy website.": {
+  "si": "ඉංග්‍රීසියෙන් පිළිවෙළකට ලියා සෑම කොටසක්ම පුරවන්න (අදාළ නොවේ නම් “N/A” ලියන්න). මකනයක් හෝ නිවැරදි කිරීමේ දියරයක් භාවිත කරන්න එපා. ගමන් බලපත්‍රයේ අත්සනම යොදන්න. අලුත්ම පෝරමය තානාපති කාර්යාලයේ වෙබ් අඩවියෙන් ලබා ගන්න.",
+  "ja": "英語で丁寧に書き、すべての欄に記入します（該当しない欄は「N/A」）。消しゴムや修正液は使わないでください。署名はパスポートと同じにします。最新の申請書は大使館のウェブサイトから入手してください。"
+ },
+ "Book an appointment and submit": {
+  "si": "හමුවක් වෙන් කර ඉදිරිපත් කරන්න",
+  "ja": "予約して申請する"
+ },
+ "Book on the visa centre’s website and print the confirmation. Dress neatly, arrive 15 minutes early, take your token and wait your turn. Hand over originals and copies, pay, keep the receipt and use it to track your application.": {
+  "si": "වීසා මධ්‍යස්ථානයේ වෙබ් අඩවියෙන් වෙන් කර තහවුරු කිරීම මුද්‍රණය කරන්න. පිළිවෙළකට ඇඳ, විනාඩි 15ක් කලින් පැමිණ, ටෝකනය ගෙන ඔබේ වාරය එන තුරු සිටින්න. මුල් පිටපත් සහ ඡායා පිටපත් භාර දී, මුදල් ගෙවා, රිසිට්පත තබාගෙන එයින් අයදුම්පතේ තත්ත්වය බලන්න.",
+  "ja": "ビザ申請センターのウェブサイトで予約し、確認書を印刷します。きちんとした服装で15分前に到着し、番号札を取って順番を待ちます。原本とコピーを提出して支払いを済ませ、領収書は大切に保管して、申請状況の確認に使ってください。"
+ },
+ "Collect your visa": {
+  "si": "වීසා ලබා ගන්න",
+  "ja": "ビザを受け取る"
+ },
+ "Take your receipt and ID. Check your name, dates and spelling, and report any error at once.": {
+  "si": "රිසිට්පත සහ හැඳුනුම්පත ගෙන යන්න. නම, දින සහ අකුරු පරීක්ෂා කර වැරැද්දක් ඇත්නම් වහාම දන්වන්න.",
+  "ja": "領収書と身分証明書を持参します。氏名、日付、つづりを確認し、誤りがあればすぐに伝えてください。"
+ },
+ "Complete Visit Japan Web": {
+  "si": "Visit Japan Web සම්පූර්ණ කරන්න",
+  "ja": "Visit Japan Webに登録する"
+ },
+ "24 to 72 hours before your flight, fill in immigration and customs details at <a>vjw.digital.go.jp</a> and save the QR codes to your photos.": {
+  "si": "ගුවන් ගමනට පැය 24 ත් 72 ත් අතර කාලයකට පෙර <a>vjw.digital.go.jp</a> හි ආගමන සහ රේගු විස්තර පුරවා QR කේත ඔබේ ඡායාරූප අතර සුරකින්න.",
+  "ja": "出発の24〜72時間前に、<a>vjw.digital.go.jp</a>で入国審査と税関の情報を入力し、QRコードを写真に保存します。"
+ },
+ "Proof for the visa": {
+  "si": "වීසා සඳහා මුදල් සාක්ෂි",
+  "ja": "ビザのための資金の証明"
+ },
+ "Deposit enough well in advance. A separate account for this trip helps.": {
+  "si": "ප්‍රමාණවත් මුදලක් බොහෝ කලින් තැන්පත් කරන්න. මෙම ගමනට වෙනම ගිණුමක් තිබීම ප්‍රයෝජනවත්‍ය.",
+  "ja": "十分な金額を、余裕をもって預け入れておきます。この旅行専用の口座があると便利です。"
+ },
+ "Cover flights, hotel, meals and local travel. The amount depends on how long you stay.": {
+  "si": "ගුවන් ගමන්, හෝටලය, ආහාර සහ දේශීය ගමන් වියදම් ආවරණය විය යුතුය. මුදල නැවතී සිටින කාලය අනුව වෙනස් වේ.",
+  "ja": "航空券、ホテル、食事、現地の交通費をまかなえる金額が必要です。金額は滞在日数によって変わります。"
+ },
+ "After submitting, do not withdraw from that account until the visa is approved.": {
+  "si": "ඉදිරිපත් කළ පසු වීසා අනුමත වන තුරු එම ගිණුමෙන් මුදල් ගන්න එපා.",
+  "ja": "申請後は、ビザが下りるまでその口座から引き出さないでください。"
+ },
+ "In Japan": {
+  "si": "ජපානයේදී",
+  "ja": "日本でのお金"
+ },
+ "Change money to yen before you leave. There is no exchange at or near the Head Temple.": {
+  "si": "පිටත් වීමට පෙර මුදල් යෙන් වලට මාරු කරගන්න. ප්‍රධාන විහාරයේ හෝ ඒ අවට මුදල් මාරු කළ නොහැක.",
+  "ja": "出発前に円に両替してください。総本山とその周辺に両替所はありません。"
+ },
+ "Keep about 10,000 yen aside for emergencies.": {
+  "si": "හදිසි අවස්ථා සඳහා යෙන් 10,000ක් පමණ වෙන් කර තබන්න.",
+  "ja": "緊急用に約10,000円を別に取っておきます。"
+ },
+ "Activate your credit card before leaving Sri Lanka and check its limit. Many shops at the temple take only yen.": {
+  "si": "ශ්‍රී ලංකාවෙන් පිටවීමට පෙර ක්‍රෙඩිට් කාඩ්පත සක්‍රිය කර එහි සීමාව පරීක්ෂා කරන්න. විහාරයේ බොහෝ කඩ භාර ගන්නේ යෙන් පමණි.",
+  "ja": "クレジットカードは、スリランカを出る前に使えるようにし、利用限度額を確認してください。総本山の売店の多くは、日本円の現金のみです。"
+ },
+ "Group budget": {
+  "si": "කණ්ඩායම් අයවැය",
+  "ja": "グループの予算"
+ },
+ "Agree a budget together.": {
+  "si": "අයවැය එකට සාකච්ඡා කර එකඟ වන්න.",
+  "ja": "予算は全員で話し合って決めます。"
+ },
+ "One or two members record all collections and spending daily and share it with everyone.": {
+  "si": "සාමාජිකයන් එක් අයෙක් හෝ දෙදෙනෙක් සියලු එකතු කිරීම් සහ වියදම් දිනපතා සටහන් කර සැමට පෙන්වන්න.",
+  "ja": "1〜2人の担当者が、集金と支出を毎日記録し、全員に共有します。"
+ },
+ "The embassy may phone to check your details. Answer truthfully and patiently. Never guess. If you miss the call, call back and apologise.": {
+  "si": "ඔබේ විස්තර පරීක්ෂා කිරීමට තානාපති කාර්යාලයෙන් දුරකථන ඇමතුමක් ලැබිය හැකිය. ඇත්තම, ඉවසීමෙන් කියන්න. කිසි විටෙක අනුමානයෙන් පිළිතුරු දෙන්න එපා. ඇමතුම මඟ හැරුණොත් ආපසු අමතා සමාව ඉල්ලන්න.",
+  "ja": "大使館から確認の電話が来ることがあります。落ち着いて、事実をそのまま答えてください。推測で答えてはいけません。電話に出られなかったときは、かけ直してお詫びしてください。"
+ },
+ "What is the reason for your visit?": {
+  "si": "ඔබේ ගමනට හේතුව කුමක්ද?",
+  "ja": "渡航の目的は何ですか？"
+ },
+ "Say your real purpose: a pilgrimage to the Head Temple, Taisekiji.": {
+  "si": "ඔබේ සැබෑ අරමුණ කියන්න: ප්‍රධාන විහාරය වන ටයිසෙකිජි වෙත වන්දනා ගමනක්.",
+  "ja": "本当の目的を伝えます。総本山大石寺への登山（参詣）です。"
+ },
+ "How will you manage expenses and meals?": {
+  "si": "වියදම් සහ ආහාර සඳහා මුදල් යොදන්නේ කෙසේද?",
+  "ja": "費用と食事はどうしますか？"
+ },
+ "You pay your own costs. Meals at the temple are provided and paid for by you.": {
+  "si": "ඔබේ වියදම් ඔබම ගෙවයි. විහාරයේ ආහාර සපයන අතර ඒ සඳහා ඔබ මුදල් ගෙවයි.",
+  "ja": "費用は自己負担です。お寺での食事は用意され、代金は自分で支払います。"
+ },
+ "Who decided you could go?": {
+  "si": "ඔබට යා හැකි බව තීරණය කළේ කවුද?",
+  "ja": "誰が渡航を決めましたか？"
+ },
+ "The priest in charge in Japan approves, on the communicator’s recommendation.": {
+  "si": "සම්බන්ධීකාරකගේ නිර්දේශය මත ජපානයේ භාරකාර ස්වාමීන් වහන්සේ අනුමැතිය දෙයි.",
+  "ja": "連絡担当者の推薦を受け、日本の担当の御僧侶が許可します。"
+ },
+ "Where is the place you are visiting?": {
+  "si": "ඔබ යන ස්ථානය කොහේද?",
+  "ja": "訪問先はどこですか？"
+ },
+ "Taisekiji, in Fujinomiya, Shizuoka, near Mt. Fuji.": {
+  "si": "ෆුජි කන්ද අසල, ෂිසුඔකා ප්‍රාන්තයේ ෆුජිනොමියා නගරයේ ටයිසෙකිජි.",
+  "ja": "富士山に近い、静岡県富士宮市の大石寺です。"
+ },
+ "Need help? Ask your group leader, or find the embassy on the <a>Japanese embassy locator</a>. Rules and fees change, so confirm them before you apply.": {
+  "si": "උදව් අවශ්‍යද? ඔබේ කණ්ඩායම් නායකයාගෙන් අසන්න, නැතහොත් <a>ජපන් තානාපති කාර්යාල ලැයිස්තුවෙන්</a> තානාපති කාර්යාලය සොයාගන්න. නීති සහ ගාස්තු වෙනස් වන නිසා අයදුම් කිරීමට පෙර තහවුරු කරගන්න.",
+  "ja": "お困りのときは、グループリーダーに尋ねるか、<a>在外公館の一覧</a>から大使館を探してください。規則と料金は変わるため、申請前に必ず確認してください。"
+ },
+ "For group travel": {
+  "si": "කණ්ඩායම් ගමන සඳහා",
+  "ja": "団体で旅行するときは"
+ },
+ "Group leader": {
+  "si": "කණ්ඩායම් නායකයා",
+  "ja": "グループリーダー"
+ },
+ "Name one sub-leader for every 8 to 10 members.": {
+  "si": "සාමාජිකයන් 8 ත් 10 ත් අතර පිරිසකට එක් උප නායකයෙකු බැගින් පත් කරන්න.",
+  "ja": "メンバー8〜10人につき1人、サブリーダーを決めます。"
+ },
+ "Brief everyone on times and dress for the visa office and airport.": {
+  "si": "වීසා කාර්යාලයට සහ ගුවන් තොටුපළට යන වේලාවන් සහ ඇඳුම් ගැන සියලු දෙනාට කියන්න.",
+  "ja": "ビザ申請センターと空港へ行く時間と服装を、全員に伝えます。"
+ },
+ "Keep track of members’ documents and health needs.": {
+  "si": "සාමාජිකයන්ගේ ලේඛන සහ සෞඛ්‍ය අවශ්‍යතා ගැන විමසිලිමත් වන්න.",
+  "ja": "メンバーの書類と健康面の配慮を把握します。"
+ },
+ "Prepare an action plan with dates and a person for each task.": {
+  "si": "දින සහ එක් එක් කාර්යයට පුද්ගලයෙකු සහිත ක්‍රියාකාරී සැලැස්මක් සකසන්න.",
+  "ja": "日付と担当者を入れた行動計画を作ります。"
+ },
+ "Passports in Japan": {
+  "si": "ජපානයේදී ගමන් බලපත්‍ර",
+  "ja": "日本でのパスポート管理"
+ },
+ "After immigration at the airport, the leader may collect all passports and keep them safe until departure, if the group agrees.": {
+  "si": "කණ්ඩායම එකඟ නම්, ගුවන් තොටුපළේ ආගමන කටයුතු අවසන් වූ පසු නායකයාට සියලු ගමන් බලපත්‍ර එකතු කර පිටත් වන තුරු ආරක්ෂිතව තබාගත හැකිය.",
+  "ja": "グループの同意があれば、空港での入国審査の後、リーダーが全員のパスポートを預かり、出国まで安全に保管することもできます。"
+ },
+ "On this page": {
+  "si": "මෙම පිටුවේ",
+  "ja": "このページの内容"
+ },
+ "Journey & Packing | Tozan Guide": {
+  "si": "ගමන සහ බඩු ඇසිරීම | Tozan මාර්ගෝපදේශය",
+  "ja": "旅程と荷造り | 登山ガイド"
+ },
+ "What to pack and how to travel from Sri Lanka to Taisekiji and back.": {
+  "si": "ගෙන යා යුතු දේවල් සහ ශ්‍රී ලංකාවේ සිට ටයිසෙකිජි වෙත ගොස් ආපසු එන ආකාරය.",
+  "ja": "持ち物と、スリランカから大石寺への往復の案内。"
+ },
+ "Journey &amp; Packing": {
+  "si": "ගමන සහ බඩු ඇසිරීම",
+  "ja": "旅程と荷造り"
+ },
+ "Prepare early, keep together and be on time. Japan runs to the minute.": {
+  "si": "කලින් සූදානම් වන්න, එකට සිටින්න, වේලාවට වැඩ කරන්න. ජපානයේ සෑම දෙයක්ම විනාඩියටම සිදු වේ.",
+  "ja": "早めに準備し、まとまって行動し、時間を守りましょう。日本では何事も分単位で進みます。"
+ },
+ "Sample plan": {
+  "si": "ආදර්ශ සැලැස්ම",
+  "ja": "日程の例"
+ },
+ "Your stay": {
+  "si": "නැවතී සිටීම",
+  "ja": "宿坊での過ごし方"
+ },
+ "Health": {
+  "si": "සෞඛ්‍යය",
+  "ja": "健康"
+ },
+ "Packing list": {
+  "si": "ගෙන යා යුතු දේවල්",
+  "ja": "持ち物リスト"
+ },
+ "Carry on you": {
+  "si": "ළඟ තබාගත යුතු දේවල්",
+  "ja": "手荷物に入れる物"
+ },
+ "Passport, tickets and invitation letter": {
+  "si": "ගමන් බලපත්‍රය, ටිකට්පත් සහ ආරාධනා ලිපිය",
+  "ja": "パスポート、航空券、招待状"
+ },
+ "Yen and credit card (a waist pouch or handbag)": {
+  "si": "යෙන් සහ ක්‍රෙඩිට් කාඩ්පත (ඉණේ බඳින බෑගයක හෝ අත් බෑගයක)",
+  "ja": "日本円とクレジットカード（ウエストポーチかハンドバッグに）"
+ },
+ "Small cabin bag with a padlock": {
+  "si": "ඉබි යතුරක් සහිත කුඩා අත් ගමන් මල්ලක්",
+  "ja": "南京錠付きの小さな機内持ち込みバッグ"
+ },
+ "Medicines with the prescription": {
+  "si": "බෙහෙත් සහ වෛද්‍ය වට්ටෝරුව",
+  "ja": "薬と処方箋"
+ },
+ "Phone with roaming, SIM or pocket Wi-Fi arranged": {
+  "si": "රෝමිං, SIM හෝ Pocket Wi-Fi සූදානම් කළ දුරකථනය",
+  "ja": "ローミング、SIM、ポケットWi-Fiのいずれかを手配したスマートフォン"
+ },
+ "Your emergency contact details": {
+  "si": "ඔබේ හදිසි සම්බන්ධතා විස්තර",
+  "ja": "緊急連絡先"
+ },
+ "Clothes": {
+  "si": "ඇඳුම්",
+  "ja": "衣類"
+ },
+ "Men: full suit or blazer for formal days": {
+  "si": "පිරිමි: විශේෂ දින සඳහා සම්පූර්ණ සූට් එකක් හෝ බ්ලේසර් එකක්",
+  "ja": "男性：正装の日のためのスーツまたはブレザー"
+ },
+ "Women: sari or dress below the knee, shoulders and arms covered": {
+  "si": "කාන්තා: සාරියක් හෝ දණහිසට පහළට දිග ගවුමක්, උරහිස් සහ අත් ආවරණය වන පරිදි",
+  "ja": "女性：サリー、またはひざ下丈で肩と腕が隠れる服"
+ },
+ "Long trousers, sweater or jacket": {
+  "si": "දිග කලිසම්, ස්වෙටරයක් හෝ ජැකට්ටුවක්",
+  "ja": "長ズボン、セーターまたは上着"
+ },
+ "Muffler, cap and gloves for cold mornings": {
+  "si": "සීතල උදෑසන සඳහා මෆ්ලරයක්, තොප්පියක් සහ අත් මේස්",
+  "ja": "寒い朝のためのマフラー、帽子、手袋"
+ },
+ "Plenty of socks and undergarments, and a bag for used ones": {
+  "si": "ප්‍රමාණවත් මේස් සහ යට ඇඳුම්, සහ පාවිච්චි කළ ඒවාට බෑගයක්",
+  "ja": "十分な枚数の靴下と下着、使用済みの物を入れる袋"
+ },
+ "Comfortable shoes (many steps) and slippers for the shower": {
+  "si": "පහසු සපත්තු (පඩි බොහොමයි) සහ නාන කාමරයට සෙරෙප්පු",
+  "ja": "歩きやすい靴（階段が多いため）と、シャワー用のスリッパ"
+ },
+ "Personal and practical": {
+  "si": "පෞද්ගලික සහ ප්‍රයෝජනවත් දේවල්",
+  "ja": "身の回り品と便利な物"
+ },
+ "Towel, soap and shaving or cosmetic bag": {
+  "si": "තුවායක්, සබන් සහ රැවුල් බෑමේ හෝ රූපලාවන්‍ය බෑගය",
+  "ja": "タオル、石けん、ひげそり用品または化粧ポーチ"
+ },
+ "Cloth bag to carry things to the shower": {
+  "si": "නාන කාමරයට දේවල් ගෙන යාමට රෙදි බෑගයක්",
+  "ja": "シャワーに持って行く物を入れる布袋"
+ },
+ "Cold cream and lip balm": {
+  "si": "කෝල්ඩ් ක්‍රීම් සහ ලිප් බාම්",
+  "ja": "保湿クリームとリップクリーム"
+ },
+ "Small torch": {
+  "si": "කුඩා විදුලි පන්දමක්",
+  "ja": "小さな懐中電灯"
+ },
+ "2 or 3 hangers": {
+  "si": "හැංගර් 2ක් හෝ 3ක්",
+  "ja": "ハンガー2〜3本"
+ },
+ "Matching luggage tags for the group, and a cloth to clean bag wheels": {
+  "si": "කණ්ඩායමට එක සමාන බඩු ලේබල්, සහ බෑග් රෝද පිරිසිදු කිරීමට රෙදි කැබැල්ලක්",
+  "ja": "グループでそろえた荷物タグと、キャスターを拭く布"
+ },
+ "Put the Head Temple address on the outside of your luggage and your Sri Lanka address in a side pocket. No knives, scissors, lighters or liquids in hand luggage. Stay within your weight limit so there is room for things you bring home.": {
+  "si": "ප්‍රධාන විහාරයේ ලිපිනය ගමන් මල්ලේ පිටතින්ද, ශ්‍රී ලංකාවේ ලිපිනය පැති සාක්කුවකද තබන්න. අත් ගමන් මල්ලේ පිහි, කතුරු, ලයිටර් හෝ දියර ගෙන යන්න එපා. ආපසු ගෙන එන දේවල් වලට ඉඩ තිබෙන පරිදි බර සීමාව තුළ සිටින්න.",
+  "ja": "荷物の外側に総本山の住所を、横のポケットにスリランカの住所を入れてください。手荷物に刃物、はさみ、ライター、液体は入れないでください。持ち帰る物が入るよう、重量制限には余裕を持たせましょう。"
+ },
+ "Leaving Sri Lanka": {
+  "si": "ශ්‍රී ලංකාවෙන් පිටත් වීම",
+  "ja": "スリランカを出発する"
+ },
+ "Confirm flights and hotel the day before. Check your documents before leaving home. Reach the airport at least 2 hours early, earlier on working days. Keep bags together and never leave them unattended.": {
+  "si": "පෙර දින ගුවන් ගමන් සහ හෝටලය තහවුරු කරන්න. නිවසින් පිටවීමට පෙර ලේඛන පරීක්ෂා කරන්න. අවම වශයෙන් පැය 2ක් කලින් ගුවන් තොටුපළට යන්න, වැඩ කරන දිනවල ඊටත් කලින් යන්න. බෑග් එකට තබාගෙන, කිසි විටෙක අවධානයෙන් තොරව තබන්න එපා.",
+  "ja": "前日に航空券とホテルを確認します。家を出る前に書類を点検してください。空港には2時間前までに、平日はさらに早めに到着します。荷物はまとめて置き、決して目を離さないでください。"
+ },
+ "On the flight": {
+  "si": "ගුවන් යානයේදී",
+  "ja": "機内で"
+ },
+ "Sit in your booked seat. Speak softly, drink water, walk a little and rest. Help first-time flyers. Return blankets and earphones.": {
+  "si": "වෙන් කළ අසුනේ වාඩි වන්න. හෙමින් කතා කරන්න, වතුර බොන්න, ටිකක් ඇවිදින්න, විවේක ගන්න. මුල් වරට ගුවනින් යන අයට උදව් කරන්න. බ්ලැන්කට් සහ ඉයර්ෆෝන් ආපසු දෙන්න.",
+  "ja": "予約した席に座ります。小さな声で話し、水を飲み、少し歩き、体を休めましょう。初めて飛行機に乗る方を手助けしてください。毛布とイヤホンは返却します。"
+ },
+ "Arriving in Japan": {
+  "si": "ජපානයට පැමිණීම",
+  "ja": "日本に到着したら"
+ },
+ "Check whether you land at Narita or Haneda. Be ready to say where you are going, how many days, where you will stay and whether you will go anywhere else. Answer accurately.": {
+  "si": "ඔබ බසින්නේ නරිටා වලින්ද හනෙඩා වලින්ද යන්න බලන්න. ඔබ යන්නේ කොහේද, දින කීයක්ද, නවතින්නේ කොහේද, වෙනත් තැනකට යනවාද යන්න කීමට සූදානම්ව සිටින්න. නිවැරදිව පිළිතුරු දෙන්න.",
+  "ja": "到着空港が成田か羽田かを確認しておきます。行き先、滞在日数、宿泊先、ほかに訪れる場所があるかを答えられるようにしてください。正確に答えましょう。"
+ },
+ "Airport to Taisekiji": {
+  "si": "ගුවන් තොටුපළේ සිට ටයිසෙකිජි වෙත",
+  "ja": "空港から大石寺へ"
+ },
+ "Arrange private transport with a licensed operator, or use public transport. One route: Keisei Bus and Yakisoba Express services towards Shin-Fuji, then a taxi of about 30 to 40 minutes (3 passengers per taxi, 4 at most). Check current timetables and fares.": {
+  "si": "බලපත්‍රලාභී මෙහෙයුම්කරුවෙකු සමඟ පෞද්ගලික වාහනයක් සූදානම් කරගන්න, නැතහොත් පොදු ප්‍රවාහනය භාවිත කරන්න. එක් මාර්ගයක්: ෂින්-ෆුජි දෙසට Keisei Bus සහ Yakisoba Express සේවා, ඉන්පසු විනාඩි 30 ත් 40 ත් අතර ටැක්සි ගමනක් (ටැක්සියකට මගීන් 3ක්, උපරිම 4ක්). වත්මන් කාලසටහන් සහ ගාස්තු පරීක්ෂා කරන්න.",
+  "ja": "許可を受けた事業者に貸切の送迎を頼むか、公共交通機関を使います。経路の一例：京成バスと「やきそばエクスプレス」で新富士方面へ行き、そこからタクシーで約30〜40分（1台に3人、最大4人）。最新の時刻表と運賃を確認してください。"
+ },
+ "At rest stops, remember your bus and return on time. It will not wait.": {
+  "si": "විවේක ස්ථාන වලදී ඔබේ බස් රථය මතක තබාගෙන වේලාවට ආපසු එන්න. එය ඔබ එනතුරු නොසිටියි.",
+  "ja": "休憩所では自分のバスを覚えておき、時間どおりに戻ってください。バスは待ってくれません。"
+ },
+ "Leaving for the hotel": {
+  "si": "හෝටලයට පිටත් වීම",
+  "ja": "ホテルへ移動する"
+ },
+ "Book taxis and bus tickets the day before. Clean your room, remove rubbish and check your belongings. Do not eat on the bus or train.": {
+  "si": "ටැක්සි සහ බස් ටිකට්පත් පෙර දින වෙන් කරන්න. කාමරය පිරිසිදු කර, කසළ ඉවත් කර, ඔබේ බඩු පරීක්ෂා කරන්න. බස් රථයේ හෝ දුම්‍රියේ ආහාර ගන්න එපා.",
+  "ja": "タクシーとバスの切符は前日に手配します。部屋を掃除し、ごみを片付け、忘れ物がないか確かめてください。バスや電車の中では食事をしないでください。"
+ },
+ "At the hotel": {
+  "si": "හෝටලයේදී",
+  "ja": "ホテルで"
+ },
+ "Check before using the mini fridge, as items are charged. Leave the room tidy and take all your belongings.": {
+  "si": "කුඩා ශීතකරණයේ දේවල් සඳහා මුදල් අය කරන නිසා භාවිතයට පෙර විමසන්න. කාමරය පිළිවෙළට තබා ඔබේ සියලු බඩු රැගෙන යන්න.",
+  "ja": "ミニ冷蔵庫の中の物は有料のことがあるため、使う前に確認してください。部屋を整え、忘れ物のないようにします。"
+ },
+ "Flying home": {
+  "si": "ආපසු නිවසට",
+  "ja": "帰国する"
+ },
+ "Be early for the hotel shuttle. Keep metal items in a zip bag in your carry-on. Never carry anything for a stranger. Arrange transport from the airport in Colombo before you leave.": {
+  "si": "හෝටලයේ ෂටල් බසයට කලින් එන්න. ලෝහ දේවල් අත් ගමන් මල්ලේ සිප් බෑගයක තබන්න. නාඳුනන කෙනෙකු වෙනුවෙන් කිසිවක් ගෙන යන්න එපා. පිටත් වීමට පෙරම කොළඹ ගුවන් තොටුපළේ සිට නිවසට යාමට වාහනයක් සූදානම් කරගන්න.",
+  "ja": "ホテルのシャトルバスには早めに集合します。金属類はチャック付きの袋に入れて手荷物へ。知らない人の荷物は絶対に預からないでください。コロンボの空港からの交通手段は、出発前に手配しておきます。"
+ },
+ "A sample plan": {
+  "si": "ආදර්ශ සැලැස්මක්",
+  "ja": "日程の例"
+ },
+ "An outline of a group trip of about nine days. Your dates, flights and hotels will differ, and your schedule of stay must match what you book.": {
+  "si": "දින නවයක පමණ කණ්ඩායම් ගමනක සැකැස්මකි. ඔබේ දින, ගුවන් ගමන් සහ හෝටල් වෙනස් වේ. ඔබේ වැඩසටහන ඔබ වෙන් කරන දේට ගැළපිය යුතුය.",
+  "ja": "約9日間の団体旅行の一例です。実際の日付、便、ホテルは異なります。滞在予定表は、予約の内容と一致させてください。"
+ },
+ "Days 1 to 3": {
+  "si": "දින 1 සිට 3",
+  "ja": "1〜3日目"
+ },
+ "Overnight flight from Colombo, with one stop": {
+  "si": "එක් නැවතුමක් සහිතව කොළඹ සිට රාත්‍රී ගුවන් ගමන",
+  "ja": "コロンボから夜行便で出発（経由1回）"
+ },
+ "Land at Narita and travel to Fujinomiya": {
+  "si": "නරිටා වලින් බැස ෆුජිනොමියා වෙත යාම",
+  "ja": "成田に到着し、富士宮へ移動"
+ },
+ "Stay at a local lodge near Taisekiji": {
+  "si": "ටයිසෙකිජි අසල ලැගුම්හලක නැවතීම",
+  "ja": "大石寺近くの宿に宿泊"
+ },
+ "Days 4 to 6": {
+  "si": "දින 4 සිට 6",
+  "ja": "4〜6日目"
+ },
+ "Move to the lodging temple at Taisekiji": {
+  "si": "ටයිසෙකිජි හි විහාර නවාතැනට මාරු වීම",
+  "ja": "大石寺の宿坊へ移動"
+ },
+ "Stay on the temple grounds": {
+  "si": "විහාර භූමියේ නැවතීම",
+  "ja": "境内に滞在"
+ },
+ "Days 7 to 9": {
+  "si": "දින 7 සිට 9",
+  "ja": "7〜9日目"
+ },
+ "Travel to Tokyo and stay near Haneda Airport": {
+  "si": "ටෝකියෝ වෙත ගොස් හනෙඩා ගුවන් තොටුපළ අසල නැවතීම",
+  "ja": "東京へ移動し、羽田空港の近くに宿泊"
+ },
+ "Free day, then fly home": {
+  "si": "නිදහස් දිනයක්, ඉන්පසු ආපසු ගුවන් ගමන",
+  "ja": "自由行動の日の後、帰国"
+ },
+ "Ask the hotel about an airport shuttle": {
+  "si": "ගුවන් තොටුපළට ෂටල් බසයක් තිබේදැයි හෝටලයෙන් අසන්න",
+  "ja": "空港シャトルの有無をホテルに確認"
+ },
+ "Your stay at the temple lodging": {
+  "si": "විහාර නවාතැනේ නැවතී සිටීම",
+  "ja": "宿坊での過ごし方"
+ },
+ "Room": {
+  "si": "කාමරය",
+  "ja": "部屋"
+ },
+ "Take shoes off when entering buildings. Mark yours.": {
+  "si": "ගොඩනැගිලි වලට ඇතුළු වන විට සපත්තු ගලවන්න. ඔබේ සපත්තු ලකුණු කරගන්න.",
+  "ja": "建物に入るときは靴を脱ぎます。自分の靴に目印を付けておきましょう。"
+ },
+ "Do not roll suitcases on tatami mats.": {
+  "si": "තතමි පැදුරු මත සූට්කේස් රෝද කරගෙන යන්න එපා.",
+  "ja": "畳の上でスーツケースを転がさないでください。"
+ },
+ "Fold and store your bedding each morning.": {
+  "si": "සෑම උදෑසනකම ඇඳ ඇතිරිලි නමා තබන්න.",
+  "ja": "毎朝、布団をたたんで片付けます。"
+ },
+ "Keep to lights-out and wake-up times.": {
+  "si": "විදුලි පහන් නිවන සහ අවදි වන වේලාවන් පිළිපදින්න.",
+  "ja": "消灯と起床の時間を守ります。"
+ },
+ "Shared spaces": {
+  "si": "පොදු ස්ථාන",
+  "ja": "共用の場所"
+ },
+ "Follow the shower times and dry the cubicle.": {
+  "si": "නාන වේලාවන් පිළිපැද, නාන කුටිය වියළා තබන්න.",
+  "ja": "シャワーの時間を守り、使った後は個室の水気を拭き取ります。"
+ },
+ "Label food with your name and country.": {
+  "si": "ආහාර වල ඔබේ නම සහ රට ලියා තබන්න.",
+  "ja": "食べ物には名前と国名を書きます。"
+ },
+ "Sort rubbish into the marked bins.": {
+  "si": "කසළ වෙන් කර නියමිත බඳුන් වලට දමන්න.",
+  "ja": "ごみは分別し、表示のあるごみ箱に入れます。"
+ },
+ "Look after valuables. The temple is not responsible for losses.": {
+  "si": "වටිනා දේවල් ගැන සැලකිලිමත් වන්න. නැතිවීම් ගැන විහාරය වගකියන්නේ නැත.",
+  "ja": "貴重品は各自で管理してください。紛失についてお寺は責任を負いません。"
+ },
+ "Rules": {
+  "si": "නීති",
+  "ja": "決まり"
+ },
+ "No alcohol. Smoke only in marked areas.": {
+  "si": "මත්පැන් තහනම්. දුම් පානය නියමිත ස්ථාන වල පමණි.",
+  "ja": "飲酒は禁止です。喫煙は決められた場所だけです。"
+ },
+ "Stay on the grounds at night.": {
+  "si": "රාත්‍රියේ විහාර භූමිය තුළ සිටින්න.",
+  "ja": "夜は境内から出ないでください。"
+ },
+ "No photos or recording where prohibited.": {
+  "si": "තහනම් ස්ථාන වල ඡායාරූප ගැනීම හෝ පටිගත කිරීම කරන්න එපා.",
+  "ja": "禁止されている場所では、撮影や録音をしないでください。"
+ },
+ "Follow the staff’s instructions.": {
+  "si": "කාර්ය මණ්ඩලයේ උපදෙස් පිළිපදින්න.",
+  "ja": "職員の指示に従ってください。"
+ },
+ "Health and emergencies": {
+  "si": "සෞඛ්‍යය සහ හදිසි අවස්ථා",
+  "ja": "健康と緊急時"
+ },
+ "Buy travel insurance from a reliable company.": {
+  "si": "විශ්වාසවන්ත සමාගමකින් සංචාරක රක්ෂණයක් ගන්න.",
+  "ja": "信頼できる会社の旅行保険に加入してください。"
+ },
+ "If you have a medical condition or had surgery, get your doctor’s advice before travelling and tell your group leader.": {
+  "si": "ඔබට රෝගී තත්ත්වයක් ඇත්නම් හෝ සැත්කමක් කර ඇත්නම්, ගමනට පෙර වෛද්‍ය උපදෙස් ගෙන කණ්ඩායම් නායකයාට දන්වන්න.",
+  "ja": "持病のある方や手術を受けたことのある方は、旅行前に医師に相談し、グループリーダーに伝えてください。"
+ },
+ "Bring enough medicine for the whole trip, plus a little extra.": {
+  "si": "මුළු ගමනටම ප්‍රමාණවත් බෙහෙත් සහ තව ටිකක් අමතරව ගෙන යන්න.",
+  "ja": "旅行の全日程分の薬に、少し余裕を加えて持参します。"
+ },
+ "The group should carry a first aid kit and name someone to look after it.": {
+  "si": "කණ්ඩායම ප්‍රථමාධාර කට්ටලයක් ගෙන යා යුතු අතර ඒ සඳහා අයෙකු පත් කළ යුතුය.",
+  "ja": "グループで救急セットを用意し、担当者を決めておきます。"
+ },
+ "Give a relative’s phone number to the communicator and to someone at home who is not travelling.": {
+  "si": "ඥාතියෙකුගේ දුරකථන අංකයක් සම්බන්ධීකාරකට සහ ගමනට නොයන නිවසේ කෙනෙකුට දෙන්න.",
+  "ja": "親族の電話番号を、連絡担当者と、旅行に行かないご家族などに伝えておきます。"
+ },
+ "Photos | Tozan Guide": {
+  "si": "ඡායාරූප | Tozan මාර්ගෝපදේශය",
+  "ja": "写真 | 登山ガイド"
+ },
+ "Group photos from Tozan journeys, 2002 to 2026.": {
+  "si": "2002 සිට 2026 දක්වා Tozan ගමන් වල කණ්ඩායම් ඡායාරූප.",
+  "ja": "2002年から2026年までの登山の団体写真。"
+ },
+ "Pick a journey. Tap a photo to see it full size.": {
+  "si": "ගමනක් තෝරන්න. විශාල කර බැලීමට ඡායාරූපයක් තට්ටු කරන්න.",
+  "ja": "旅を選んでください。写真をタップすると大きく表示されます。"
+ },
+ "<a>&larr; All albums</a>": {
+  "si": "<a>&larr; සියලු ඇල්බම</a>",
+  "ja": "<a>&larr; アルバム一覧</a>"
+ },
+ "Show more": {
+  "si": "තව පෙන්වන්න",
+  "ja": "もっと見る"
+ },
+ "Please turn on JavaScript to view the photos.": {
+  "si": "ඡායාරූප බැලීමට JavaScript සක්‍රිය කරන්න.",
+  "ja": "写真を見るには、JavaScriptを有効にしてください。"
+ },
+ "Photo viewer": {
+  "si": "ඡායාරූප දර්ශකය",
+  "ja": "写真ビューアー"
+ },
+ "Close": {
+  "si": "වසන්න",
+  "ja": "閉じる"
+ },
+ "Previous": {
+  "si": "පෙර",
+  "ja": "前へ"
+ },
+ "Next": {
+  "si": "ඊළඟ",
+  "ja": "次へ"
+ },
+ "Budget &amp; Tips | Tozan Guide": {
+  "si": "වියදම සහ උපදෙස් | Tozan මාර්ගෝපදේශය",
+  "ja": "費用とヒント | 登山ガイド"
+ },
+ "Sample budget, money, trains, shopping, driving and emergency numbers for Japan.": {
+  "si": "ජපානය සඳහා ආදර්ශ අයවැය, මුදල්, දුම්‍රිය, සාප්පු සවාරි, රිය පැදවීම සහ හදිසි අංක.",
+  "ja": "日本での予算の目安、お金、電車、買い物、運転、緊急連絡先。"
+ },
+ "Real planning figures from an August 2026 group trip, and practical help for your free days.": {
+  "si": "2026 අගෝස්තු කණ්ඩායම් ගමනක සැබෑ සැලසුම් සංඛ්‍යා, සහ ඔබේ නිදහස් දින සඳහා ප්‍රායෝගික උපදෙස්.",
+  "ja": "2026年8月の団体旅行で実際に使った計画の数字と、自由行動の日に役立つ情報です。"
+ },
+ "Carrying money": {
+  "si": "මුදල් රැගෙන යාම",
+  "ja": "お金の持ち方"
+ },
+ "Trains and shopping": {
+  "si": "දුම්‍රිය සහ සාප්පු",
+  "ja": "電車と買い物"
+ },
+ "Driving": {
+  "si": "රිය පැදවීම",
+  "ja": "車の運転"
+ },
+ "Emergency numbers": {
+  "si": "හදිසි අංක",
+  "ja": "緊急連絡先"
+ },
+ "Sample budget for one person": {
+  "si": "එක් අයෙකු සඳහා ආදර්ශ අයවැය",
+  "ja": "1人分の予算の目安"
+ },
+ "Estimates for a group of seven, not a quotation. Prices, fees and the exchange rate change. Rate used: ¥1 = LKR 2.13.": {
+  "si": "හත් දෙනෙකුගේ කණ්ඩායමක් සඳහා වූ ඇස්තමේන්තු මිස මිල නියම කිරීමක් නොවේ. මිල, ගාස්තු සහ විනිමය අනුපාතය වෙනස් වේ. භාවිත කළ අනුපාතය: ¥1 = රු. 2.13.",
+  "ja": "7人のグループの概算で、見積書ではありません。物価、料金、為替レートは変わります。使用レート：1円＝2.13スリランカ・ルピー。"
+ },
+ "Before you leave": {
+  "si": "පිටත් වීමට පෙර",
+  "ja": "出発前"
+ },
+ "Item": {
+  "si": "අයිතමය",
+  "ja": "項目"
+ },
+ "LKR": {
+  "si": "රු.",
+  "ja": "ルピー（LKR）"
+ },
+ "Visa centre service charge": {
+  "si": "වීසා මධ්‍යස්ථාන සේවා ගාස්තුව",
+  "ja": "ビザ申請センター手数料"
+ },
+ "Visa fee": {
+  "si": "වීසා ගාස්තුව",
+  "ja": "ビザ料金"
+ },
+ "Visa tracking": {
+  "si": "වීසා තත්ත්වය බැලීම",
+  "ja": "ビザの追跡サービス"
+ },
+ "Air ticket (return)": {
+  "si": "ගුවන් ටිකට්පත (යාම සහ ඒම)",
+  "ja": "航空券（往復）"
+ },
+ "Total": {
+  "si": "එකතුව",
+  "ja": "合計"
+ },
+ "about 275,900": {
+  "si": "275,900ක් පමණ",
+  "ja": "約275,900"
+ },
+ "Yen": {
+  "si": "යෙන්",
+  "ja": "円"
+ },
+ "Airport to Fujinomiya (shared van)": {
+  "si": "ගුවන් තොටුපළේ සිට ෆුජිනොමියා (හවුල් වෑන් රථය)",
+  "ja": "空港から富士宮（バン相乗り）"
+ },
+ "Local lodge, 4 nights with breakfast": {
+  "si": "ලැගුම්හල, උදෑසන ආහාරය සමඟ රාත්‍රී 4ක්",
+  "ja": "近くの宿、4泊朝食付き"
+ },
+ "Vehicle hire and fuel (share)": {
+  "si": "වාහන කුලිය සහ ඉන්ධන (කොටස)",
+  "ja": "レンタカーと燃料（分担）"
+ },
+ "Meals, 3 days": {
+  "si": "ආහාර, දින 3ක්",
+  "ja": "食事、3日分"
+ },
+ "Meals at the temple lodging": {
+  "si": "විහාර නවාතැනේ ආහාර",
+  "ja": "宿坊での食事"
+ },
+ "Offerings (your choice)": {
+  "si": "පූජා (ඔබේ කැමැත්ත පරිදි)",
+  "ja": "御供養（各自の志）"
+ },
+ "Ceremony tickets, 4 days": {
+  "si": "උත්සව ප්‍රවේශ පත්‍ර, දින 4ක්",
+  "ja": "儀式の参加券、4日分"
+ },
+ "Transport back to the airport (shared)": {
+  "si": "ආපසු ගුවන් තොටුපළට ප්‍රවාහනය (හවුල්)",
+  "ja": "空港への帰りの交通（相乗り）"
+ },
+ "Tokyo hotel, 2 nights (share)": {
+  "si": "ටෝකියෝ හෝටලය, රාත්‍රී 2ක් (කොටස)",
+  "ja": "東京のホテル、2泊（分担）"
+ },
+ "Meals in Tokyo": {
+  "si": "ටෝකියෝ හි ආහාර",
+  "ja": "東京での食事"
+ },
+ "Spare": {
+  "si": "අමතර මුදල්",
+  "ja": "予備費"
+ },
+ "about 135,000": {
+  "si": "135,000ක් පමණ",
+  "ja": "約135,000"
+ },
+ "Altogether about <strong>LKR 563,500</strong> per person. Not included: travel SIM, photos, photocopies, translations, affidavits, gifts and shopping.": {
+  "si": "මුළු වියදම එක් අයෙකුට <strong>රු. 563,500</strong>ක් පමණ වේ. ඇතුළත් නොවන දේ: සංචාරක SIM, ඡායාරූප, ඡායා පිටපත්, පරිවර්තන, දිවුරුම් ප්‍රකාශ, තෑගි සහ සාප්පු වියදම්.",
+  "ja": "合計で、1人あたり約<strong>563,500スリランカ・ルピー</strong>です。含まれないもの：旅行用SIM、写真、コピー、翻訳、宣誓供述書、おみやげ、買い物。"
+ },
+ "Split it up": {
+  "si": "මුදල් බෙදා තබන්න",
+  "ja": "分けて持つ"
+ },
+ "Keep separate labelled envelopes: fixed trip costs, other plans, and spare.": {
+  "si": "ලේබල් කළ වෙන වෙනම කවර තබාගන්න: ස්ථාවර ගමන් වියදම්, වෙනත් සැලසුම් සහ අමතර මුදල්.",
+  "ja": "決まった旅費、ほかの予定、予備費に分け、ラベルを付けた封筒に入れておきます。"
+ },
+ "Carry only the day’s money in your wallet.": {
+  "si": "පසුම්බියේ ගෙන යන්නේ එදිනට අවශ්‍ය මුදල් පමණි.",
+  "ja": "財布には、その日に使う分だけを入れます。"
+ },
+ "Keep a coin pouch. Coins are used often.": {
+  "si": "කාසි පසුම්බියක් තබාගන්න. කාසි නිතර අවශ්‍ය වේ.",
+  "ja": "小銭入れを用意しましょう。硬貨はよく使います。"
+ },
+ "Take some ¥1,000 notes as well as ¥10,000 notes.": {
+  "si": "¥10,000 නෝට්ටු මෙන්ම ¥1,000 නෝට්ටු කිහිපයක්ද ගන්න.",
+  "ja": "10,000円札だけでなく、1,000円札も用意します。"
+ },
+ "Cards and records": {
+  "si": "කාඩ්පත් සහ සටහන්",
+  "ja": "カードと記録"
+ },
+ "Take two cards and keep them apart.": {
+  "si": "කාඩ්පත් දෙකක් ගෙන ගොස් ඒවා වෙන වෙනම තබන්න.",
+  "ja": "カードは2枚用意し、別々に保管します。"
+ },
+ "Note what you spend each day.": {
+  "si": "දිනපතා වියදම් සටහන් කරන්න.",
+  "ja": "毎日の支出を記録します。"
+ },
+ "Settle shared costs with one named person and keep a record.": {
+  "si": "හවුල් වියදම් නම් කළ එක් අයෙකු සමඟ බේරුම් කර සටහනක් තබාගන්න.",
+  "ja": "共通の費用は担当者を1人決めて精算し、記録を残します。"
+ },
+ "Trains and shopping from Haneda": {
+  "si": "හනෙඩා සිට දුම්‍රිය සහ සාප්පු",
+  "ja": "羽田からの電車と買い物"
+ },
+ "Example: Haneda Airport to LAZONA Kawasaki Plaza, a large mall beside JR Kawasaki Station.": {
+  "si": "උදාහරණය: හනෙඩා ගුවන් තොටුපළේ සිට JR Kawasaki දුම්‍රිය ස්ථානය අසල ඇති විශාල සාප්පු සංකීර්ණයක් වන LAZONA Kawasaki Plaza වෙත.",
+  "ja": "例：羽田空港から、JR川崎駅に隣接する大型ショッピングモール「ラゾーナ川崎プラザ」へ。"
+ },
+ "Get to the airport station": {
+  "si": "ගුවන් තොටුපළ දුම්‍රිය ස්ථානයට යන්න",
+  "ja": "空港の駅へ行く"
+ },
+ "Use your hotel’s shuttle if it has one, then follow the Keikyu Line signs down to B1.": {
+  "si": "ඔබේ හෝටලයේ ෂටල් බසයක් තිබේ නම් එය භාවිත කරන්න. ඉන්පසු Keikyu Line පුවරු දිගේ B1 මහලට යන්න.",
+  "ja": "ホテルにシャトルバスがあれば利用し、京急線の案内表示に従って地下1階へ下ります。"
+ },
+ "Pay": {
+  "si": "මුදල් ගෙවන්න",
+  "ja": "支払う"
+ },
+ "Tap an IC card or buy a ticket. About ¥280 to ¥370 each way.": {
+  "si": "IC කාඩ්පතක් තබන්න හෝ ටිකට්පතක් ගන්න. එක් පැත්තකට ¥280 සිට ¥370 පමණ.",
+  "ja": "ICカードをタッチするか、切符を買います。片道約280〜370円です。"
+ },
+ "Take a Yokohama direction train": {
+  "si": "යොකොහාමා දෙසට යන දුම්‍රියක නගින්න",
+  "ja": "横浜方面の電車に乗る"
+ },
+ "Check the destination on the train, not only the platform. Get off at Keikyu-Kawasaki, 12 to 25 minutes.": {
+  "si": "වේදිකාව පමණක් නොව දුම්‍රියේ ගමනාන්තයද බලන්න. Keikyu-Kawasaki හිදී බසින්න, විනාඩි 12 සිට 25.",
+  "ja": "ホームだけでなく、電車の行き先も確認してください。京急川崎駅で降ります。所要時間は12〜25分です。"
+ },
+ "Walk to the mall": {
+  "si": "සාප්පු සංකීර්ණයට ඇවිදින්න",
+  "ja": "モールまで歩く"
+ },
+ "5 to 9 minutes towards the JR station west side. Return on a train marked for Haneda Airport.": {
+  "si": "JR දුම්‍රිය ස්ථානයේ බටහිර පැත්තට විනාඩි 5 සිට 9. ආපසු එන විට Haneda Airport ලෙස සඳහන් දුම්‍රියක නගින්න.",
+  "ja": "JR川崎駅の西口方面へ5〜9分です。帰りは「羽田空港」行きの電車に乗ります。"
+ },
+ "Welcome Suica card": {
+  "si": "Welcome Suica කාඩ්පත",
+  "ja": "Welcome Suicaカード"
+ },
+ "A tap card for visitors, sold at airport machines.": {
+  "si": "සංචාරකයන් සඳහා වූ තට්ටු කරන කාඩ්පතකි. ගුවන් තොටුපළ යන්ත්‍ර වලින් ගත හැකිය.",
+  "ja": "訪日客向けのタッチ式カードで、空港の券売機で買えます。"
+ },
+ "Valid 28 days. Unused money is not refunded.": {
+  "si": "දින 28ක් වලංගුයි. ඉතිරි මුදල් ආපසු නොදෙයි.",
+  "ja": "有効期間は28日間です。残額は払い戻されません。"
+ },
+ "¥1,500 to ¥2,000 covers this return trip with some spare.": {
+  "si": "¥1,500 සිට ¥2,000 දක්වා මුදලක් මෙම යාම් ඊම් ගමනට ප්‍රමාණවත් අතර ටිකක් ඉතිරි වේ.",
+  "ja": "1,500〜2,000円あれば、この往復に足り、少し余ります。"
+ },
+ "Some ticket machines take cash only.": {
+  "si": "සමහර ටිකට් යන්ත්‍ර මුදල් පමණක් භාර ගනී.",
+  "ja": "現金しか使えない券売機もあります。"
+ },
+ "At the mall": {
+  "si": "සාප්පු සංකීර්ණයේදී",
+  "ja": "モールで"
+ },
+ "Usually open 10:00 to 21:00.": {
+  "si": "සාමාන්‍යයෙන් 10:00 සිට 21:00 දක්වා විවෘතයි.",
+  "ja": "通常の営業時間は10:00〜21:00です。"
+ },
+ "Supermarket, 100 yen shop, electronics, clothing and food court.": {
+  "si": "සුපිරි වෙළඳසැල, යෙන් 100 කඩය, ඉලෙක්ට්‍රොනික භාණ්ඩ, ඇඳුම් සහ ආහාර අංශය.",
+  "ja": "スーパー、100円ショップ、家電、衣料品、フードコートがあります。"
+ },
+ "For a group, trains cost far less than two taxis. A taxi helps with many bags.": {
+  "si": "කණ්ඩායමකට ටැක්සි දෙකකට වඩා දුම්‍රිය බොහෝ ලාභයි. බෑග් වැඩි නම් ටැක්සියක් පහසුයි.",
+  "ja": "グループなら、タクシー2台より電車のほうがずっと安く済みます。荷物が多いときはタクシーが便利です。"
+ },
+ "On the train": {
+  "si": "දුම්‍රියේදී",
+  "ja": "電車の中で"
+ },
+ "Move away from the doors.": {
+  "si": "දොරවල් අසලින් ඉවත් වී සිටින්න.",
+  "ja": "ドアの前から離れて、奥へ進みます。"
+ },
+ "Wear your backpack on your front when crowded.": {
+  "si": "සෙනඟ වැඩි විට පිටේ බෑගය ඉදිරිපසට දමාගන්න.",
+  "ja": "混んでいるときは、リュックを前に抱えます。"
+ },
+ "Check the last shuttle time back to your hotel.": {
+  "si": "හෝටලයට යන අවසන් ෂටල් බසයේ වේලාව පරීක්ෂා කරන්න.",
+  "ja": "ホテルへ戻るシャトルバスの最終時刻を確認しておきます。"
+ },
+ "Driving in Japan": {
+  "si": "ජපානයේ රිය පැදවීම",
+  "ja": "日本での運転"
+ },
+ "Only if your group hires a vehicle. Japan drives on the left, as Sri Lanka does.": {
+  "si": "ඔබේ කණ්ඩායම වාහනයක් කුලියට ගන්නේ නම් පමණි. ශ්‍රී ලංකාවේ මෙන්ම ජපානයේද වාහන ධාවනය කරන්නේ වම් පැත්තේය.",
+  "ja": "グループで車を借りる場合だけお読みください。日本はスリランカと同じ左側通行です。"
+ },
+ "You need an International Driving Permit under the <strong>1949 Geneva Convention</strong>, your Sri Lankan licence and your passport, every time you drive. Get the permit before you leave. Check current rules at <a>english.jaf.or.jp</a>.": {
+  "si": "රිය පදවන සෑම විටම <strong>1949 ජිනීවා සම්මුතිය</strong> යටතේ නිකුත් කළ ජාත්‍යන්තර රියදුරු බලපත්‍රයක්, ඔබේ ශ්‍රී ලංකා රියදුරු බලපත්‍රය සහ ගමන් බලපත්‍රය අවශ්‍යයි. පිටත් වීමට පෙර බලපත්‍රය ලබා ගන්න. වත්මන් නීති <a>english.jaf.or.jp</a> හි බලන්න.",
+  "ja": "運転するときは毎回、<strong>1949年ジュネーブ条約</strong>に基づく国際運転免許証、スリランカの運転免許証、パスポートが必要です。国際運転免許証は出発前に取得してください。最新の規則は<a>english.jaf.or.jp</a>で確認できます。"
+ },
+ "Key rules": {
+  "si": "ප්‍රධාන නීති",
+  "ja": "主な規則"
+ },
+ "No alcohol at all if you are driving.": {
+  "si": "රිය පදවන්නේ නම් මත්පැන් කිසිසේත් ගන්න එපා.",
+  "ja": "運転する人は、お酒を一切飲んではいけません。"
+ },
+ "Seatbelts for every seat. Child seat under 6.": {
+  "si": "සියලු අසුන් වල ආසන පටි පළඳින්න. අවුරුදු 6ට අඩු ළමයින්ට ළමා අසුනක් අවශ්‍යයි.",
+  "ja": "全席でシートベルトを着用します。6歳未満の子どもにはチャイルドシートが必要です。"
+ },
+ "No phone in your hand, even at a red light.": {
+  "si": "රතු එළියේදී වුවද දුරකථනය අතට ගන්න එපා.",
+  "ja": "赤信号で止まっているときも、携帯電話を手に持ってはいけません。"
+ },
+ "Stop completely at every railway crossing and at 止まれ (stop) signs.": {
+  "si": "සෑම දුම්‍රිය හරස් මාර්ගයකදීම සහ 止まれ (නවතින්න) පුවරු අසලදී සම්පූර්ණයෙන්ම නවත්වන්න.",
+  "ja": "踏切と「止まれ」の標識では、必ず完全に停止します。"
+ },
+ "Do not turn on a red light. Follow green arrows only in their direction.": {
+  "si": "රතු එළියේදී හරවන්න එපා. කොළ ඊතල පෙන්වන දිශාවට පමණක් යන්න.",
+  "ja": "赤信号では曲がれません。青い矢印が出たときは、その方向にだけ進めます。"
+ },
+ "Pedestrians at crossings always go first. Watch for bicycles and scooters when turning.": {
+  "si": "පදික මාරු වල සැමවිටම පදිකයන්ට මුල් තැන දෙන්න. හරවන විට පාපැදි සහ ස්කූටර් ගැන විමසිලිමත් වන්න.",
+  "ja": "横断歩道では歩行者が常に優先です。曲がるときは自転車とスクーターに注意してください。"
+ },
+ "With no sign: 60 km/h on ordinary roads, 100 km/h on expressways. Follow posted limits.": {
+  "si": "පුවරුවක් නැති නම්: සාමාන්‍ය මාර්ග වල පැයට කි.මී. 60, අධිවේගී මාර්ග වල පැයට කි.මී. 100. පුවරු වල ඇති සීමාවන් පිළිපදින්න.",
+  "ja": "標識がない場合、一般道は時速60 km、高速道路は時速100 kmです。標識があれば、その制限速度に従ってください。"
+ },
+ "At the rental counter": {
+  "si": "වාහන කුලියට දෙන ස්ථානයේදී",
+  "ja": "レンタカーの受付で"
+ },
+ "Pay the deposit with a card in the driver’s name.": {
+  "si": "රියදුරුගේ නමින් ඇති කාඩ්පතකින් තැන්පතුව ගෙවන්න.",
+  "ja": "保証金は、運転者本人名義のカードで支払います。"
+ },
+ "Ask about insurance excess, fuel type, return fuel policy and the 24 hour accident number.": {
+  "si": "රක්ෂණයේදී ඔබ ගෙවිය යුතු කොටස, ඉන්ධන වර්ගය, ආපසු දෙන විට ඉන්ධන පිරවීමේ කොන්දේසි සහ පැය 24 අනතුරු අංකය ගැන අසන්න.",
+  "ja": "保険の免責額、燃料の種類、返却時の給油の決まり、24時間対応の事故連絡先を確認します。"
+ },
+ "Ask for an ETC toll card and English navigation.": {
+  "si": "ETC අධිවේගී ගාස්තු කාඩ්පතක් සහ ඉංග්‍රීසි මාර්ග සංචාලනයක් ඉල්ලන්න.",
+  "ja": "ETCカードと英語のカーナビを頼みます。"
+ },
+ "Photograph all sides of the car and any scratches before driving.": {
+  "si": "පැදවීමට පෙර වාහනයේ සියලු පැති සහ සීරීම් ඡායාරූප ගන්න.",
+  "ja": "運転する前に、車の全側面と傷を写真に撮っておきます。"
+ },
+ "Parking and fuel": {
+  "si": "නැවැත්වීම සහ ඉන්ධන",
+  "ja": "駐車と給油"
+ },
+ "Do not park on city streets. Use coin parking: 空 means vacant, 満 means full.": {
+  "si": "නගර වීදි වල වාහන නවත්වන්න එපා. කාසි දමන වාහන නැවැත්වීමේ ස්ථාන භාවිත කරන්න: 空 යනු ඉඩ ඇත, 満 යනු පිරී ඇත.",
+  "ja": "市街地の道路に駐車しないでください。コインパーキングを使います。「空」は空きあり、「満」は満車です。"
+ },
+ "Backing into a space is normal.": {
+  "si": "පසුපසට ගෙන වාහනය නැවැත්වීම සාමාන්‍ය දෙයකි.",
+  "ja": "バックでの駐車が一般的です。"
+ },
+ "セルフ means self service. Red nozzle is regular, yellow high octane, green diesel.": {
+  "si": "セルフ යනු තමන්ම පිරවීමයි. රතු නළය සාමාන්‍ය පෙට්‍රල්, කහ ඔක්ටේන් වැඩි පෙට්‍රල්, කොළ ඩීසල්.",
+  "ja": "「セルフ」は自分で給油する店です。赤いノズルはレギュラー、黄色はハイオク、緑は軽油です。"
+ },
+ "At a staffed station say “Regular mantan de onegaishimasu” (fill with regular, please).": {
+  "si": "සේවකයන් සිටින පිරවුම්හලකදී “Regular mantan de onegaishimasu” (රෙගියුලර් මන්තන් දෙ ඔනෙගයිෂිමස්) කියන්න. තේරුම: කරුණාකර සාමාන්‍ය පෙට්‍රල් වලින් ටැංකිය පුරවන්න.",
+  "ja": "店員のいる店では「レギュラー満タンでお願いします」（Regular mantan de onegaishimasu）と伝えます。"
+ },
+ "Some stations take cash only.": {
+  "si": "සමහර පිරවුම්හල් මුදල් පමණක් භාර ගනී.",
+  "ja": "現金しか使えない店もあります。"
+ },
+ "Emergency numbers in Japan": {
+  "si": "ජපානයේ හදිසි අංක",
+  "ja": "日本の緊急連絡先"
+ },
+ "Police": {
+  "si": "පොලිසිය",
+  "ja": "警察"
+ },
+ "Ambulance and fire": {
+  "si": "ගිලන් රථ සහ ගිනි නිවීම",
+  "ja": "救急・消防"
+ },
+ "Road assistance (JAF)": {
+  "si": "මාර්ග සහාය (JAF)",
+  "ja": "ロードサービス（JAF）"
+ },
+ "After a road accident, always call the police, then the rental company.": {
+  "si": "මාර්ග අනතුරකින් පසු සැමවිටම පළමුව පොලිසියටත්, ඉන්පසු වාහනය කුලියට දුන් සමාගමටත් අමතන්න.",
+  "ja": "交通事故のときは、必ず最初に警察へ、次にレンタカー会社へ電話してください。"
+ },
+ "Privacy | Tozan Guide": {
+  "si": "පෞද්ගලිකත්වය | Tozan මාර්ගෝපදේශය",
+  "ja": "プライバシー | 登山ガイド"
+ },
+ "Privacy information for the Tozan Guide.": {
+  "si": "Tozan මාර්ගෝපදේශයේ පෞද්ගලිකත්ව තොරතුරු.",
+  "ja": "登山ガイドのプライバシーに関する情報。"
+ },
+ "What this website stores and which outside services it uses.": {
+  "si": "මෙම වෙබ් අඩවිය ගබඩා කරන දේ සහ භාවිත කරන බාහිර සේවා.",
+  "ja": "このサイトが保存する情報と、利用している外部サービスについて。"
+ },
+ "What we collect": {
+  "si": "අප එකතු කරන දේ",
+  "ja": "収集する情報"
+ },
+ "This website has no forms that send information to us. Do not send passport or bank details through this site.": {
+  "si": "අපට තොරතුරු එවන පෝරම මෙම වෙබ් අඩවියේ නැත. ගමන් බලපත්‍ර හෝ බැංකු විස්තර මෙම අඩවිය හරහා එවන්න එපා.",
+  "ja": "このサイトには、情報を送信するフォームはありません。パスポートや銀行の情報を、このサイトを通じて送らないでください。"
+ },
+ "Stored on your device": {
+  "si": "ඔබේ උපාංගයේ සුරැකෙන දේ",
+  "ja": "お使いの端末に保存される情報"
+ },
+ "Your browser remembers which checklist items you ticked. Clearing your browser data removes them.": {
+  "si": "ඔබ ලකුණු කළ ලැයිස්තු අයිතම ඔබේ බ්‍රවුසරය මතක තබාගනී. බ්‍රවුසර දත්ත මැකූ විට ඒවා ඉවත් වේ.",
+  "ja": "チェックリストで付けたチェックは、ブラウザーに保存されます。ブラウザーのデータを消去すると、チェックも消えます。"
+ },
+ "Outside services": {
+  "si": "බාහිර සේවා",
+  "ja": "外部サービス"
+ },
+ "Pages load fonts from Google Fonts, a map from Google Maps, and photos from Cloudflare R2 and images.weserv.nl. These services can see your IP address.": {
+  "si": "පිටු වලට Google Fonts වෙතින් අකුරු, Google Maps වෙතින් සිතියමක්, සහ Cloudflare R2 හා images.weserv.nl වෙතින් ඡායාරූප ලැබේ. මෙම සේවාවන්ට ඔබේ IP ලිපිනය දැකිය හැකිය.",
+  "ja": "ページでは、Google Fontsの書体、Google マップの地図、Cloudflare R2とimages.weserv.nlの写真を読み込みます。これらのサービスには、お使いのIPアドレスが伝わります。"
+ },
+ "Photos of members": {
+  "si": "සාමාජිකයන්ගේ ඡායාරූප",
+  "ja": "メンバーの写真"
+ },
+ "If you are in a photo and want it removed, tell your group leader.": {
+  "si": "ඔබ ඡායාරූපයක සිටී නම් සහ එය ඉවත් කිරීමට අවශ්‍ය නම්, ඔබේ කණ්ඩායම් නායකයාට කියන්න.",
+  "ja": "ご自身が写っている写真の削除を希望される場合は、グループリーダーにお伝えください。"
+ },
+ "Terms | Tozan Guide": {
+  "si": "නියමයන් | Tozan මාර්ගෝපදේශය",
+  "ja": "利用規約 | 登山ガイド"
+ },
+ "Terms for using the Tozan Guide.": {
+  "si": "Tozan මාර්ගෝපදේශය භාවිත කිරීමේ නියමයන්.",
+  "ja": "登山ガイドの利用規約。"
+ },
+ "Terms of use": {
+  "si": "භාවිත නියමයන්",
+  "ja": "利用規約"
+ },
+ "A guide for members, not official advice.": {
+  "si": "සාමාජිකයන් සඳහා මාර්ගෝපදේශයක් මිස නිල උපදෙස් නොවේ.",
+  "ja": "メンバーのための案内であり、公式な助言ではありません。"
+ },
+ "This guide helps members prepare for travel. Visa rules, fees, timetables and temple instructions change. Confirm them with the embassy, your transport provider and your group leader.": {
+  "si": "මෙම මාර්ගෝපදේශය සාමාජිකයන්ට ගමනට සූදානම් වීමට උදව් කරයි. වීසා නීති, ගාස්තු, කාලසටහන් සහ විහාර උපදෙස් වෙනස් වේ. ඒවා තානාපති කාර්යාලයෙන්, ප්‍රවාහන සේවාවෙන් සහ ඔබේ කණ්ඩායම් නායකයාගෙන් තහවුරු කරගන්න.",
+  "ja": "このガイドは、メンバーの旅の準備をお手伝いするものです。ビザの規則、料金、時刻表、お寺からの案内は変わることがあります。大使館、交通機関、グループリーダーに確認してください。"
+ },
+ "The committee and website are not responsible for a rejected visa, missed travel or lost belongings.": {
+  "si": "ප්‍රතික්ෂේප වූ වීසා, මඟ හැරුණු ගමන් හෝ නැති වූ බඩු ගැන කමිටුව සහ වෙබ් අඩවිය වගකියන්නේ නැත.",
+  "ja": "ビザの不許可、旅行の中止や乗り遅れ、荷物の紛失について、委員会とこのサイトは責任を負いません。"
+ },
+ "Photos belong to the members who took them. Please do not republish them without permission.": {
+  "si": "ඡායාරූප අයිති ඒවා ගත් සාමාජිකයන්ටය. අවසරයකින් තොරව ඒවා නැවත පළ කරන්න එපා.",
+  "ja": "写真の権利は、撮影したメンバーにあります。許可なく転載しないでください。"
+ }
+}

@@ -4,6 +4,7 @@
   "private": true,
   "description": "Static travel guide and group photos for the Tozan journey",
   "scripts": {
-    "dev": "npx http-server -p 8000 -c-1"
+    "dev": "npx http-server -p 8000 -c-1",
+    "languages": "node tools/build-languages.mjs"
   }
 }

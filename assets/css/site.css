@@ -32,6 +32,21 @@ h3{font-size:1.0625rem;letter-spacing:-.01em;line-height:1.35}
 .top nav a:hover,.top nav a[aria-current]{color:var(--ink)}
 .top nav a[aria-current]{font-weight:500}
 
+.lang{display:flex;gap:1rem;padding-left:1.5rem;border-left:1px solid var(--line)}
+.top nav{margin-left:auto;margin-right:.5rem}
+.lang a{text-decoration:none;font-size:.875rem;color:var(--muted);padding:.6rem 0;white-space:nowrap;transition:color .15s}
+.lang a:hover,.lang a[aria-current]{color:var(--ink)}
+.lang a[aria-current]{font-weight:500}
+
+/* Sinhala and Japanese letters need their own font, no tight spacing and a little more height. */
+:lang(si){--sans:"Geist","Noto Sans Sinhala","Sinhala Sangam MN","Iskoola Pota",sans-serif}
+:lang(ja){--sans:"Geist","Noto Sans JP","Hiragino Sans","Yu Gothic",sans-serif}
+html:not(:lang(en)) :is(body,h1,h2,h3,.album strong){letter-spacing:0}
+html:not(:lang(en)) body{line-height:1.8}
+html:not(:lang(en)) h1{font-size:clamp(2rem,4.6vw,3.25rem);line-height:1.3}
+html:not(:lang(en)) :is(h2,h3){line-height:1.5}
+html:lang(ja){line-break:strict;word-break:auto-phrase}
+
 /* Home: words first, then one wide photo that keeps the temple hall and the mountain in frame. */
 .hero{padding:3rem 0 0}
 .hero-text{display:grid;grid-template-columns:7fr 5fr;gap:2rem 4rem;align-items:end;margin-bottom:2.5rem}
@@ -159,7 +174,7 @@ html:has(.viewer[open]){overflow:hidden}
 footer{color:var(--muted);padding:2.5rem 24px;text-align:center;font-size:.875rem;border-top:1px solid var(--line)}
 footer p{margin:0}
 footer strong{color:var(--ink);font-weight:500}
-footer span{margin:0 .6em}
+footer p > span:not(.by){margin:0 .6em}
 footer nav{display:flex;justify-content:center;gap:1.5rem;margin-top:.5rem}
 footer a{text-decoration:none;padding:4px 0}
 footer a:hover,footer a[aria-current]{color:var(--ink);text-decoration:underline}
@@ -176,7 +191,10 @@ footer a:hover,footer a[aria-current]{color:var(--ink);text-decoration:underline
 }
 @media (max-width:600px){
   .wrap{width:calc(100% - 40px)}
-  .top nav{gap:1.1rem}
+  .top .wrap{flex-wrap:wrap;gap:0 1rem;padding:.35rem 0}
+  .top nav{order:3;width:100%;margin:0;justify-content:space-between;gap:.75rem}
+  .lang{border:0;padding:0;gap:.9rem}
+  .top nav a,.lang a{padding:.45rem 0}
   .top nav a{font-size:.875rem}
   .hero{padding-top:1.75rem}
   .hero-text{margin-bottom:1.75rem;gap:1.25rem}
@@ -188,7 +206,7 @@ footer a:hover,footer a[aria-current]{color:var(--ink);text-decoration:underline
   .links a{grid-template-columns:1fr auto}
   .links span{grid-column:1;grid-row:2;font-size:.9375rem}
   .links a::after{grid-column:2;grid-row:1}
-  section[id]{scroll-margin-top:3rem}
+  section[id]{scroll-margin-top:5.5rem}
   .thumbs{grid-template-columns:repeat(3,1fr);gap:4px}
   .map{height:18rem}
   .viewer .bar{padding:.75rem 1.25rem}
@@ -196,5 +214,5 @@ footer a:hover,footer a[aria-current]{color:var(--ink);text-decoration:underline
   .viewer .arrow{margin:0 1.25rem;background:rgba(255,255,255,.85)}
   .viewer .strip button{width:3.25rem;height:3.25rem}
 }
-@media (max-width:359px){.top nav{gap:.8rem}.top nav a{font-size:.8125rem}.top .wrap{gap:.5rem}}
+@media (max-width:359px){.top nav a,.lang a{font-size:.8125rem}}
 @media print{.top,footer,.toc,.btn{display:none}}
