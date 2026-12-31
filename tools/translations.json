@@ -1,8 +1,4 @@
 {
- "Tozan Guide | Travel to Taisekiji, Japan": {
-  "si": "Tozan මාර්ගෝපදේශය | ජපානයේ ටයිසෙකිජි වෙත ගමන",
-  "ja": "登山ガイド | 大石寺への旅"
- },
  "Skip to content": {
   "si": "අන්තර්ගතයට යන්න",
   "ja": "本文へ移動"
@@ -26,10 +22,6 @@
  "Budget": {
   "si": "වියදම",
   "ja": "費用"
- },
- "Passport, visa, journey and packing guide with group photos for Sri Lankan members travelling to Taisekiji.": {
-  "si": "ටයිසෙකිජි වෙත යන ශ්‍රී ලාංකික සාමාජිකයන් සඳහා ගමන් බලපත්‍රය, වීසා, ගමන සහ බඩු ඇසිරීම පිළිබඳ මාර්ගෝපදේශය සහ කණ්ඩායම් ඡායාරූප.",
-  "ja": "大石寺へ登山するスリランカのメンバーのための、パスポート・ビザ・旅程・荷造りの案内と団体写真。"
  },
  "Main": {
   "si": "ප්‍රධාන මෙනුව",
@@ -170,14 +162,6 @@
  "Legal": {
   "si": "නීතිමය තොරතුරු",
   "ja": "規約と方針"
- },
- "Passport & Visa | Tozan Guide": {
-  "si": "ගමන් බලපත්‍රය සහ වීසා | Tozan මාර්ගෝපදේශය",
-  "ja": "パスポートとビザ | 登山ガイド"
- },
- "Passport, documents, money proof and the Japan visa steps for Tozan.": {
-  "si": "Tozan සඳහා ගමන් බලපත්‍රය, ලේඛන, මුදල් සාක්ෂි සහ ජපන් වීසා පියවර.",
-  "ja": "登山のためのパスポート、書類、資金の証明、日本のビザ申請の手順。"
  },
  "Applying for and receiving the visa is each member’s own responsibility. The committee and communicator can help, but only the embassy decides.": {
   "si": "වීසා සඳහා අයදුම් කිරීම සහ ලබා ගැනීම එක් එක් සාමාජිකයාගේ වගකීමකි. කමිටුවට සහ සම්බන්ධීකාරකට උදව් කළ හැකි නමුත් තීරණය ගන්නේ තානාපති කාර්යාලය පමණි.",
@@ -715,14 +699,6 @@
   "si": "මෙම පිටුවේ",
   "ja": "このページの内容"
  },
- "Journey & Packing | Tozan Guide": {
-  "si": "ගමන සහ බඩු ඇසිරීම | Tozan මාර්ගෝපදේශය",
-  "ja": "旅程と荷造り | 登山ガイド"
- },
- "What to pack and how to travel from Sri Lanka to Taisekiji and back.": {
-  "si": "ගෙන යා යුතු දේවල් සහ ශ්‍රී ලංකාවේ සිට ටයිසෙකිජි වෙත ගොස් ආපසු එන ආකාරය.",
-  "ja": "持ち物と、スリランカから大石寺への往復の案内。"
- },
  "Journey &amp; Packing": {
   "si": "ගමන සහ බඩු ඇසිරීම",
   "ja": "旅程と荷造り"
@@ -1074,10 +1050,6 @@
  "Next": {
   "si": "ඊළඟ",
   "ja": "次へ"
- },
- "Budget &amp; Tips | Tozan Guide": {
-  "si": "වියදම සහ උපදෙස් | Tozan මාර්ගෝපදේශය",
-  "ja": "費用とヒント | 登山ガイド"
  },
  "Sample budget, money, trains, shopping, driving and emergency numbers for Japan.": {
   "si": "ජපානය සඳහා ආදර්ශ අයවැය, මුදල්, දුම්‍රිය, සාප්පු සවාරි, රිය පැදවීම සහ හදිසි අංක.",
@@ -1510,5 +1482,33 @@
  "Photos belong to the members who took them. Please do not republish them without permission.": {
   "si": "ඡායාරූප අයිති ඒවා ගත් සාමාජිකයන්ටය. අවසරයකින් තොරව ඒවා නැවත පළ කරන්න එපා.",
   "ja": "写真の権利は、撮影したメンバーにあります。許可なく転載しないでください。"
+ },
+ "Tozan Guide | Travel to Taisekiji, Japan from Sri Lanka": {
+  "si": "Tozan මාර්ගෝපදේශය | ශ්‍රී ලංකාවේ සිට ජපානයේ ටයිසෙකිජි වෙත ගමන",
+  "ja": "大石寺 登山ガイド | スリランカから大石寺への旅"
+ },
+ "Step-by-step Tozan guide for Sri Lankan members: passport, Japan visa, flights, packing, budget and travel to Taisekiji near Mt. Fuji.": {
+  "si": "ශ්‍රී ලාංකික සාමාජිකයන් සඳහා පියවරෙන් පියවර Tozan මාර්ගෝපදේශය: ගමන් බලපත්‍රය, ජපන් වීසා, ගුවන් ගමන්, බඩු ඇසිරීම, වියදම සහ ෆුජි කන්ද අසල ටයිසෙකිජි වෙත ගමන.",
+  "ja": "スリランカのメンバーのための登山案内。パスポート、日本のビザ、航空券、荷造り、費用、富士山のふもとの大石寺への行き方を順番に説明します。"
+ },
+ "Japan visa from Sri Lanka: documents and steps | Tozan Guide": {
+  "si": "ශ්‍රී ලංකාවේ සිට ජපන් වීසා: ලේඛන සහ පියවර | Tozan මාර්ගෝපදේශය",
+  "ja": "スリランカからの日本ビザ申請：必要書類と手順 | 登山ガイド"
+ },
+ "Document checklist, application steps, proof of money and embassy questions for a Japan visa from Sri Lanka, written for Tozan travellers.": {
+  "si": "ශ්‍රී ලංකාවේ සිට ජපන් වීසා සඳහා ලේඛන ලැයිස්තුව, අයදුම් කරන පියවර, මුදල් සාක්ෂි සහ තානාපති කාර්යාලයේ ප්‍රශ්න. Tozan ගමන් යන අය සඳහා.",
+  "ja": "スリランカから日本のビザを申請するための書類チェックリスト、手順、資金の証明、大使館からの質問。登山に参加する方のための案内です。"
+ },
+ "Travel to Taisekiji: packing and day plan | Tozan Guide": {
+  "si": "ටයිසෙකිජි වෙත ගමන: බඩු ඇසිරීම සහ දින සැලැස්ම | Tozan මාර්ගෝපදේශය",
+  "ja": "大石寺への旅：荷造りと日程 | 登山ガイド"
+ },
+ "What to pack and how to travel from Sri Lanka to Taisekiji in Fujinomiya and back, with an example day plan.": {
+  "si": "ගෙන යා යුතු දේවල්, ශ්‍රී ලංකාවේ සිට ෆුජිනොමියාහි ටයිසෙකිජි වෙත ගොස් ආපසු එන ආකාරය සහ ආදර්ශ දින සැලැස්මක්.",
+  "ja": "持ち物、スリランカから富士宮市の大石寺への往復の方法、日程の例。"
+ },
+ "Japan trip budget and tips from Sri Lanka | Tozan Guide": {
+  "si": "ශ්‍රී ලංකාවේ සිට ජපන් ගමනේ වියදම සහ උපදෙස් | Tozan මාර්ගෝපදේශය",
+  "ja": "スリランカからの日本旅行の費用とヒント | 登山ガイド"
  }
 }

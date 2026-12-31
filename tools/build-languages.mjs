@@ -4,10 +4,12 @@ import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 
 const root = new URL('../', import.meta.url);
 const pages = ['index', 'visa', 'journey', 'photos', 'tips', 'privacy-policy', 'terms-of-service'];
+const site = 'https://www.tozanpilgrimage.org/';
+const locales = { si: 'si_LK', ja: 'ja_JP' };
 const fonts = { si: 'Noto+Sans+Sinhala', ja: 'Noto+Sans+JP' };
 const inline = '[^<]*(?:<(?:strong|a)(?: [^>]*)?>[^<]*</(?:strong|a)>[^<]*)*';
 const element = new RegExp(`<(title|h1|h2|h3|p|li|summary|td|th|span|button|a|strong)((?: [^>]*)?)>(${inline})</\\1>`, 'g');
-const attribute = /( (?:alt|title|aria-label)="|<meta name="description" content=")([^"]+)"/g;
+const attribute = /( (?:alt|title|aria-label)="|<meta (?:name="description"|property="og:(?:title|description)") content=")([^"]+)"/g;
 const bare = (html) => html.replace(/<(\w+) [^>]*>/g, '<$1>').trim();
 const skip = (text) => !/[A-Za-z]/.test(text.replace(/<[^>]+>|&\w+;/g, ''));
 
@@ -38,6 +40,8 @@ export function build(write = true) {
         return words[text]?.[lang] ?? text;
       })
         .replace('<html lang="en">', `<html lang="${lang}">`)
+        .replace('content="en_US"', `content="${locales[lang]}"`)
+        .replace(/(rel="canonical" href=|property="og:url" content=)"([^"]+)"/g, (all, start, address) => `${start}"${address.replace(site, site + lang + '/')}"`)
         .replace('family=Geist:wght@400;500;600', `family=Geist:wght@400;500;600&family=${fonts[lang]}:wght@400;500;600`)
         .replace(/(<div class="lang"[\s\S]*?<\/div>)|href="\/(?!assets|favicon|site\.webmanifest)/g, (all, switcher) => switcher
           ? switcher.replace(' aria-current="true"', '').replace(`hreflang="${lang}"`, `hreflang="${lang}" aria-current="true"`)
