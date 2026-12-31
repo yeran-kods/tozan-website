@@ -3,6 +3,8 @@ window.ALBUMS = [
  {
   "id": "2026-09",
   "title": "September 2026",
+  "cover": "images/2026-1.jpg",
+  "coverAt": "center 38%",
   "bigFiles": true,
   "note": "Group pilgrimage",
   "sets": [
@@ -96,6 +98,8 @@ window.ALBUMS = [
  {
   "id": "2026",
   "title": "March 2026",
+  "cover": "images/2026-15.jpeg",
+  "coverAt": "center 92%",
   "note": "Mr. Dhammika and group",
   "sets": [
    {
@@ -141,6 +145,8 @@ window.ALBUMS = [
  {
   "id": "2025",
   "title": "November 2025",
+  "cover": "images/members-ceremony-day-16.jpg",
+  "coverAt": "center",
   "bigFiles": true,
   "note": "Group pilgrimage",
   "sets": [

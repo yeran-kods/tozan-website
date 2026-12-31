@@ -196,8 +196,11 @@
   window.ALBUMS.forEach((album) => {
     const first = album.cover || album.sets[0].items.find((f) => !isVideo(f));
     const link = el('a', { className: 'album', href: '#' + album.id });
+    // "coverAt" picks which part of a tall cover photo shows, for example "center 90%" for near the bottom.
+    const cover = el('img', { src: album.coverAt ? 'https://images.weserv.nl/?url=' + HOST + first + '&w=900&output=webp&q=80' : thumb(first, 600), alt: '', loading: 'lazy' });
+    if (album.coverAt) cover.style.objectPosition = album.coverAt;
     link.append(
-      el('img', { src: thumb(first, 600), alt: '', loading: 'lazy' }),
+      cover,
       el('strong', { textContent: albumTitle(album.title) }),
       el('span', { textContent: say(album.note) + ' · ' + say('{n} items', count(album)) }),
     );
